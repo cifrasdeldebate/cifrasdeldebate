@@ -160,3 +160,9 @@ details.fold summary { cursor: pointer; color: var(--garnet); font-weight: 600; 
 .about { max-width: 720px; margin: 3.5rem auto 1rem; padding: 1.4rem 1.6rem; border-left: 3px solid var(--garnet); background: #fafafa; font-size: 0.95rem; }
 .about h3 { margin-top: 0; font-size: 1.1rem; }
 .about p:last-child { margin-bottom: 0; }
+
+/* language switch */
+.lang-switch { order: 99; display: inline-flex; align-items: center; gap: 0.35rem; margin-left: auto; padding: 0.2rem 0.5rem;
+  border: 1px solid var(--line); border-radius: 6px; color: var(--ink); text-decoration: none; font-size: 0.8rem; font-weight: 600; }
+.lang-switch:hover { border-color: var(--ink); }
+.lang-switch svg { display: block; border-radius: 2px; }

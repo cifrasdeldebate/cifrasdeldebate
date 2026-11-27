@@ -1,0 +1,58 @@
+---
+title: ""
+lang: en
+---
+
+```{r}
+lang <- "en"
+source("../R/helpers.R", encoding = "UTF-8")
+d <- read_claims()
+q <- read_insults()
+```
+
+::: {.hero}
+<p class="kicker">Four-way debate · 26 November 2026</p>
+
+# How much of what they said was true?
+
+<p class="lead">Figures from the four candidates in the last debate before the 29 November election, checked against official statistics.</p>
+:::
+
+<div class="toggle">
+<button class="on" data-mode="ver">Verifiable claims only</button>
+<button data-mode="all">All claims</button>
+</div>
+
+```{r}
+#| output: asis
+cards <- ""
+for (k in seq_len(nrow(candidates))) cards <- paste0(cards, card_html(d, k, q))
+cat('<div class="cards">', cards, '</div>')
+```
+
+<div class="legend">
+<span class="dot v-true"></span>True
+<span class="dot v-half"></span>Half true
+<span class="dot v-false"></span>False
+<span class="dot v-nv"></span>Not verifiable with official statistics
+</div>
+
+<p class="more"><a href="datos.html">See all the figures, topic by topic →</a></p>
+
+<div class="about">
+<h3>About this website</h3>
+<p>Everything comes from the four-way debate of 26 November, which you can watch in full on <a href="https://www.youtube.com/watch?v=zciNSh50M18&t=7769s">YouTube</a> or read in the <a href="../documentos/transcripcion_debate.pdf">PDF transcript</a> (in Spanish), with every checked figure marked in the text.</p>
+<p>I built this website with the help of Claude, an AI assistant: finding sources, downloading the data, and producing the charts and texts. I have checked myself that the sources, the figures and the references to each candidate are correct, and I have verified every quote against the video. Even so, it was done in very little time and there may be mistakes.</p>
+<p>If you find one, or know of an official figure for any of the claims listed as not verifiable, I would be very grateful if you got in touch. The idea is to keep completing this list together so that it reflects reality as closely as possible.</p>
+</div>
+
+<script>
+document.body.dataset.mode = 'ver';
+document.querySelectorAll('.toggle button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.toggle button').forEach(function (x) { x.classList.remove('on'); });
+    b.classList.add('on');
+    document.body.dataset.mode = b.dataset.mode;
+  });
+});
+</script>

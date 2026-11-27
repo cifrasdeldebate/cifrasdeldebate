@@ -1,0 +1,23 @@
+---
+title: "Methodology"
+lang: en
+---
+
+**What was checked.** Every claim with a specific figure made by Santiago Abascal (VOX), Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP) and Ada Colau (Frente Amplio) in the four-way debate of 26 November 2026, grouped into five topics. Each claim has the minute of the video so anyone can check it.
+
+**What it is compared with.** Only official statistics: INE, Eurostat, Banco de España, ECB, OECD, CGPJ, Cadastre, Social Security and government ministries. If the only available source is a study by a private company, a party, a trade union or an organisation, the claim is classed as not verifiable.
+
+**How each claim is rated.**
+
+- **True:** the figure is less than 10% away from the official figure, lies within the range given by the statistics, or matches the official figure rounded the way the candidate says it (for example, "1%" for 1.28%).
+- **Half true:** the figure is between 10% and 25% away, refers to a different concept or period, or the claim has two parts and only one is correct.
+- **False:** the figure is more than 25% away or goes in the opposite direction to the official figure.
+- **Not verifiable:** there is no official statistic to check it against.
+
+When the candidate talks about a change ("has risen 74%", "has tripled", "from 5,000 to 20,000 million"), the deviation is measured on the change, not on the final level. When two years are compared, the same statistical categories are used for both.
+
+The same rule applies to all four candidates.
+
+**Percentages.** The main page shows two versions. The first uses all assessed claims as the denominator. The second uses only the verifiable ones, leaving out the "not verifiable" claims. The topic in which each candidate gave the most figures is calculated over their claims with figures, not over all their speaking time.
+
+**Charts.** All charts are built from the original series and are in Spanish. Only when a claim is false does the chart mark the candidate's figure with a black diamond.

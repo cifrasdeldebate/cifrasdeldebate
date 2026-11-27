@@ -1,0 +1,17 @@
+---
+title: "Personal attacks"
+lang: en
+---
+
+```{r}
+lang <- "en"
+source("../R/helpers.R", encoding = "UTF-8")
+q <- read_insults()
+```
+
+Besides figures, the debate also had personal attacks. Here we list them: insults, nicknames and accusations aimed at the person rather than at their policies. Each one has the minute of the video so it can be heard in context. Criticism of a rival's record or proposals is not counted. Quotes are translated from Spanish.
+
+```{r}
+#| output: asis
+cat(insults_html(q))
+```

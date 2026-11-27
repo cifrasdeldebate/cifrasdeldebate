@@ -1,0 +1,55 @@
+---
+title: "The figures, topic by topic"
+lang: en
+---
+
+```{r}
+lang <- "en"
+source("../R/helpers.R", encoding = "UTF-8")
+d <- read_claims()
+```
+
+<nav class="blocknav">
+<a href="#inmigracion">Immigration</a>
+<a href="#vivienda">Housing</a>
+<a href="#economia">Economy and jobs</a>
+<a href="#servicios">Public services</a>
+<a href="#fiscalidad">Taxes and inequality</a>
+</nav>
+
+<p class="intro">Charts are in Spanish. Each claim below its chart is translated.</p>
+
+## Immigration {#inmigracion}
+
+```{r}
+#| output: asis
+cat(block_html(d, "inmigracion"))
+```
+
+## Housing {#vivienda}
+
+```{r}
+#| output: asis
+cat(block_html(d, "vivienda"))
+```
+
+## Economy and jobs {#economia}
+
+```{r}
+#| output: asis
+cat(block_html(d, "economia"))
+```
+
+## Public services and pensions {#servicios}
+
+```{r}
+#| output: asis
+cat(block_html(d, "servicios"))
+```
+
+## Taxes and inequality {#fiscalidad}
+
+```{r}
+#| output: asis
+cat(block_html(d, "fiscalidad"))
+```

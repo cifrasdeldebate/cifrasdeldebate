@@ -13,7 +13,7 @@ q <- read_insults()
 
 # ¿Cuánto de lo que dijeron era cierto?
 
-<p class="lead">Hemos contrastado con estadísticas oficiales las cifras que dieron los cuatro candidatos en el último debate antes de las elecciones del 29 de noviembre.</p>
+<p class="lead">Cifras contrastadas con estadísticas oficiales de lo que dijeron los cuatro candidatos en el último debate antes de las elecciones del 29 de noviembre.</p>
 :::
 
 <div class="toggle">
@@ -40,7 +40,7 @@ cat('<div class="cards">', cards, '</div>')
 <div class="about">
 <h3>Sobre esta web</h3>
 <p>Todo parte del debate a cuatro del 26 de noviembre, que puedes ver completo en <a href="https://www.youtube.com/watch?v=zciNSh50M18&t=7769s">YouTube</a> o leer en la <a href="documentos/transcripcion_debate.pdf">transcripción en PDF</a>, con cada cifra comprobada marcada en el texto.</p>
-<p>Esta web la he preparado con ayuda de Claude, un asistente de inteligencia artificial: la búsqueda de fuentes, la descarga de los datos, los gráficos y los textos. Yo misma he ido verificando que las fuentes, los datos y las alusiones a cada candidato son correctos, y he comprobado cada cita en el vídeo. Aun así, se ha hecho en muy poco tiempo y entiendo que puede haber errores.</p>
+<p>Esta web la he preparado con Claude: la búsqueda de fuentes, la descarga de los datos, los gráficos y los textos. Yo misma he ido verificando que las fuentes, los datos y las alusiones a cada candidato son correctos, y he comprobado cada cita en el vídeo. Aun así, se ha hecho en muy poco tiempo y entiendo que puede haber errores.</p>
 <p>Si encuentras alguno, o conoces un dato oficial para alguna de las afirmaciones que aparecen como no verificables, te agradecería mucho que me escribieras. La idea es seguir completando esta lista entre todos para que quede lo más fiel posible a la realidad.</p>
 </div>
 

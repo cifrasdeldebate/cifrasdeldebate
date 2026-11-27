@@ -166,6 +166,53 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script>
+// Language switch: a flag in the navbar that opens the same page in the other language.
+// English pages live in en/ with the same file names as the Spanish ones.
+(function () {
+  var uk = '<svg viewBox="0 0 60 30" width="24" height="12" aria-hidden="true"><clipPath id="ukc"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>';
+  var es = '<svg viewBox="0 0 750 500" width="24" height="16" aria-hidden="true"><rect width="750" height="500" fill="#AA151B"/><rect y="125" width="750" height="250" fill="#F1BF00"/></svg>';
+
+  var parts = location.pathname.split('/');
+  var file = parts.pop() || 'index.html';
+  var isEn = parts[parts.length - 1] === 'en';
+
+  var a = document.createElement('a');
+  a.className = 'lang-switch';
+  a.href = isEn ? '../' + file : 'en/' + file;
+  a.title = isEn ? 'Ver en español' : 'Read in English';
+  a.innerHTML = (isEn ? es : uk) + '<span>' + (isEn ? 'ES' : 'EN') + '</span>';
+  var bar = document.querySelector('.navbar .navbar-container') || document.querySelector('.navbar');
+  if (bar) bar.appendChild(a);
+
+  if (!isEn) return;
+
+  // On English pages: point the menu to the English pages and translate it
+  var labels = {
+    'Resumen': ['Summary', 'index.html'],
+    'Los datos': ['The figures', 'datos.html'],
+    'Descalificaciones': ['Personal attacks', 'descalificaciones.html'],
+    'Metodología': ['Methodology', 'metodologia.html'],
+    'Transcripción': ['Transcript (ES)', '../documentos/transcripcion_debate.pdf']
+  };
+  document.querySelectorAll('.navbar .nav-link').forEach(function (l) {
+    var span = l.querySelector('.menu-text') || l;
+    var key = span.textContent.trim();
+    if (labels[key]) {
+      span.textContent = labels[key][0];
+      l.setAttribute('href', labels[key][1]);
+    }
+  });
+  var brand = document.querySelector('.navbar-brand');
+  if (brand) brand.setAttribute('href', 'index.html');
+  var foot = document.querySelector('.nav-footer-center');
+  if (foot) {
+    foot.innerHTML = '<a href="https://www.youtube.com/watch?v=zciNSh50M18&t=7769s">Debate video</a> · ' +
+      '<a href="../documentos/transcripcion_debate.pdf">Transcript (PDF, Spanish)</a> · ' +
+      'Data: INE, Eurostat, Banco de España, ECB, OECD, CGPJ, MIVAU, Cadastre, Interior, Imserso, Equality, Education, CIS and Incasòl.';
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

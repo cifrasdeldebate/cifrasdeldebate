@@ -30,6 +30,7 @@ format:
   html:
     theme: default
     css: styles.css
+    include-after-body: lang.html
     toc: false
     page-layout: custom
     smooth-scroll: true
