@@ -4,6 +4,7 @@ project:
   resources:
     - graficos/**
     - logos/**
+    - documentos/**
 
 website:
   title: "Cifras del debate"
@@ -18,8 +19,10 @@ website:
         text: Descalificaciones
       - href: metodologia.qmd
         text: Metodología
+      - href: documentos/transcripcion_debate.pdf
+        text: Transcripción
   page-footer:
-    center: "Datos: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, MIVAU, Catastro, Interior, Imserso, Igualdad, Educación, CIS e Incasòl."
+    center: "[Vídeo del debate](https://www.youtube.com/watch?v=zciNSh50M18&t=7769s) · [Transcripción (PDF)](documentos/transcripcion_debate.pdf) · Datos: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, MIVAU, Catastro, Interior, Imserso, Igualdad, Educación, CIS e Incasòl."
 
 lang: es
 

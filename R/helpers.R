@@ -54,8 +54,11 @@ read_claims <- function(path = claims_xls) {
   d <- as.data.frame(read_excel(path, sheet = "afirmaciones"))
   d <- d[d$bloque %in% blocks$id, ]
   for (v in c("veredicto", "cifra_oficial", "grafico", "fuente", "notas")) {
+    d[[v]] <- as.character(d[[v]])
     d[[v]][is.na(d[[v]])] <- ""
   }
+  # Excel turns a typed "FALSE" into a logical value
+  d$veredicto[toupper(d$veredicto) == "FALSE"] <- "Falso"
   d
 }
 
@@ -205,8 +208,14 @@ insults_html <- function(q) {
       '<div class="topic"><span>Dirigidas sobre todo a</span><b>', target, '</b></div>',
       '</div>')
 
-    top <- x[x$destacada %in% 1, ]
-    rest <- x[!(x$destacada %in% 1), ]
+    # highlighted ones if the sheet marks them, otherwise the first three
+    if ("destacada" %in% names(x)) {
+      pick <- x$destacada %in% 1
+    } else {
+      pick <- seq_len(nrow(x)) <= 3
+    }
+    top <- x[pick, ]
+    rest <- x[!pick, ]
     items <- ""
     for (i in seq_len(nrow(top))) {
       items <- paste0(items,

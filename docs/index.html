@@ -112,6 +112,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./metodologia.html"> 
 <span class="menu-text">Metodología</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./documentos/transcripcion_debate.pdf"> 
+<span class="menu-text">Transcripción</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -141,11 +145,11 @@ Hemos contrastado con estadísticas oficiales las cifras que dieron los cuatro c
 </section>
 </div>
 <div class="toggle">
-<button class="on" data-mode="all">
-Todas las afirmaciones
-</button>
-<button data-mode="ver">
+<button class="on" data-mode="ver">
 Solo las verificables
+</button>
+<button data-mode="all">
+Todas las afirmaciones
 </button>
 </div>
 <div class="cards">
@@ -360,7 +364,22 @@ Ada Colau
 <p class="more">
 <a href="datos.html">Ver todas las cifras, tema a tema →</a>
 </p>
+<div class="about">
+<h3>
+Sobre esta web
+</h3>
+<p>
+Todo parte del debate a cuatro del 26 de noviembre, que puedes ver completo en <a href="https://www.youtube.com/watch?v=zciNSh50M18&amp;t=7769s">YouTube</a> o leer en la <a href="documentos/transcripcion_debate.pdf">transcripción en PDF</a>, con cada cifra comprobada marcada en el texto.
+</p>
+<p>
+Esta web la he preparado con ayuda de Claude, un asistente de inteligencia artificial: la búsqueda de fuentes, la descarga de los datos, los gráficos y los textos. Yo misma he ido verificando que las fuentes, los datos y las alusiones a cada candidato son correctos, y he comprobado cada cita en el vídeo. Aun así, se ha hecho en muy poco tiempo y entiendo que puede haber errores.
+</p>
+<p>
+Si encuentras alguno, o conoces un dato oficial para alguna de las afirmaciones que aparecen como no verificables, te agradecería mucho que me escribieras. La idea es seguir completando esta lista entre todos para que quede lo más fiel posible a la realidad.
+</p>
+</div>
 <script>
+document.body.dataset.mode = 'ver';
 document.querySelectorAll('.toggle button').forEach(function (b) {
   b.addEventListener('click', function () {
     document.querySelectorAll('.toggle button').forEach(function (x) { x.classList.remove('on'); });
@@ -856,7 +875,7 @@ document.querySelectorAll('.toggle button').forEach(function (b) {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Datos: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, MIVAU, Catastro, Interior, Imserso, Igualdad, Educación, CIS e Incasòl.</p>
+<p><a href="https://www.youtube.com/watch?v=zciNSh50M18&amp;t=7769s">Vídeo del debate</a> · <a href="documentos/transcripcion_debate.pdf">Transcripción (PDF)</a> · Datos: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, MIVAU, Catastro, Interior, Imserso, Igualdad, Educación, CIS e Incasòl.</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

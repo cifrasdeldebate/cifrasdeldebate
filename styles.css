@@ -155,3 +155,8 @@ h3 { margin-top: 2.5rem; font-size: 1.3rem; }
 .intro { font-size: 1.05rem; color: var(--muted); margin: 0.5rem 0 1.5rem; }
 details.fold { margin: 1.5rem 0 2rem; }
 details.fold summary { cursor: pointer; color: var(--garnet); font-weight: 600; }
+
+/* closing note */
+.about { max-width: 720px; margin: 3.5rem auto 1rem; padding: 1.4rem 1.6rem; border-left: 3px solid var(--garnet); background: #fafafa; font-size: 0.95rem; }
+.about h3 { margin-top: 0; font-size: 1.1rem; }
+.about p:last-child { margin-bottom: 0; }
