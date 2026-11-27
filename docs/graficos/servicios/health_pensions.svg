@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4653.90" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4645.98" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<path d=" M650.52 2836.62 L779.76 2791.62 L909.18 2785.86 L1038.42 2763.00 L1167.66 2725.74 L1296.90 2691.00 L1426.14 2660.22 L1555.56 2606.40 L1684.80 2559.24 L1814.04 2519.28 L1943.28 2455.20 L2072.52 2376.54 L2201.94 2308.50 L2331.18 2240.64 L2460.42 2158.92 L2589.66 2090.34 L2718.90 2031.30 L2848.32 1971.36 L2977.56 1905.66 L3106.80 1856.70 L3236.04 1802.70 L3365.28 1746.54 L3494.70 1684.44 L3623.94 1593.18 L3753.18 1500.66 L3882.42 1439.28 L4011.66 1335.06 L4141.08 1214.28 L4270.32 977.40 L4399.56 794.52" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<path d=" M650.52 2934.18 L779.76 2901.24 L909.18 2904.48 L1038.42 2879.64 L1167.66 2845.08 L1296.90 2802.06 L1426.14 2770.74 L1555.56 2725.38 L1684.80 2677.14 L1814.04 2594.88 L1943.28 2510.28 L2072.52 2445.66 L2201.94 2376.18 L2331.18 2283.48 L2460.42 2197.44 L2589.66 2225.52 L2718.90 2253.60 L2848.32 2323.44 L2977.56 2344.50 L3106.80 2342.16 L3236.04 2296.62 L3365.28 2277.90 L3494.70 2253.78 L3623.94 2210.40 L3753.18 2152.80 L3882.42 2006.10 L4011.66 1960.56 L4141.08 1887.48 L4270.32 1806.84 L4399.56 1740.96" stroke-linejoin="round" style="fill:none;stroke:#CC8500;stroke-width:31.68"/>
+	<text x="4469.58" y="847.49" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">Pensiones de vejez</text>
+	<text x="4469.58" y="1793.93" style="font-family:'Helvetica';font-size:151.20px;fill:#CC8500">Sanidad</text>
+	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="650.70" y1="2928.78" x2="595.62" y2="2928.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2981.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">25</text>
+	<line x1="650.70" y1="2547.72" x2="595.62" y2="2547.72" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2600.69" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">50</text>
+	<line x1="650.70" y1="2166.84" x2="595.62" y2="2166.84" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2219.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">75</text>
+	<line x1="650.70" y1="1785.78" x2="595.62" y2="1785.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1838.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
+	<line x1="650.70" y1="1404.72" x2="595.62" y2="1404.72" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1457.68" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">125</text>
+	<line x1="650.70" y1="1023.84" x2="595.62" y2="1023.84" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1076.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">150</text>
+	<line x1="650.70" y1="642.78" x2="595.62" y2="642.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="695.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">175</text>
+	<line x1="650.70" y1="3309.66" x2="5304.60" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="650.70" y1="3309.66" x2="650.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="650.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">1995</text>
+	<line x1="1297.08" y1="3309.66" x2="1297.08" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1297.08" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2000</text>
+	<line x1="1943.46" y1="3309.66" x2="1943.46" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1943.46" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2005</text>
+	<line x1="2589.84" y1="3309.66" x2="2589.84" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2589.84" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2010</text>
+	<line x1="3236.22" y1="3309.66" x2="3236.22" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3236.22" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2015</text>
+	<line x1="3882.60" y1="3309.66" x2="3882.60" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3882.60" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Eurostat (gov_10a_exp). En 2024: pensiones 165.050 M€, sanidad 102.942 M€.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Miles de millones de euros</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Gasto en pensiones de vejez y en sanidad</text>
+</svg>

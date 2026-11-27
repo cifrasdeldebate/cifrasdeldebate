@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.000in" viewBox="0 0 5760 3600" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3600" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3600.00" style="fill:#FFFFFF"/>
+	<rect x="3.60" y="3.60" width="5752.80" height="3592.80" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<rect x="1310.94" y="534.42" width="4251.06" height="2536.92" style="fill:#FFFFFF"/>
+	<rect x="1314.54" y="538.02" width="4243.86" height="2529.72" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<line x1="1310.94" y1="3071.34" x2="1310.94" y2="534.42" style="stroke:#F0F0F0;stroke-width:5.40"/>
+	<line x1="2323.08" y1="3071.34" x2="2323.08" y2="534.42" style="stroke:#F0F0F0;stroke-width:5.40"/>
+	<line x1="3335.22" y1="3071.34" x2="3335.22" y2="534.42" style="stroke:#F0F0F0;stroke-width:5.40"/>
+	<line x1="4347.36" y1="3071.34" x2="4347.36" y2="534.42" style="stroke:#F0F0F0;stroke-width:5.40"/>
+	<line x1="5359.50" y1="3071.34" x2="5359.50" y2="534.42" style="stroke:#F0F0F0;stroke-width:5.40"/>
+	<rect x="1310.94" y="534.42" width="60.66" height="230.58" style="fill:#99334D"/>
+	<rect x="1310.94" y="534.42" width="60.66" height="230.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="822.60" width="263.16" height="230.76" style="fill:#99334D"/>
+	<rect x="1310.94" y="822.60" width="263.16" height="230.76" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="1110.96" width="3795.66" height="230.58" style="fill:#99334D"/>
+	<rect x="1310.94" y="1110.96" width="3795.66" height="230.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="1399.32" width="1315.80" height="230.58" style="fill:#99334D"/>
+	<rect x="1310.94" y="1399.32" width="1315.80" height="230.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="1687.50" width="1670.04" height="230.76" style="fill:#99334D"/>
+	<rect x="1310.94" y="1687.50" width="1670.04" height="230.76" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="1975.86" width="1700.46" height="230.58" style="fill:#99334D"/>
+	<rect x="1310.94" y="1975.86" width="1700.46" height="230.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="2264.04" width="384.48" height="230.76" style="fill:#99334D"/>
+	<rect x="1310.94" y="2264.04" width="384.48" height="230.76" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="2552.40" width="667.98" height="230.58" style="fill:#99334D"/>
+	<rect x="1310.94" y="2552.40" width="667.98" height="230.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1310.94" y="2840.76" width="252.90" height="230.58" style="fill:#99334D"/>
+	<rect x="1310.94" y="2840.76" width="252.90" height="230.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<text x="1435.14" y="684.63" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">0.6</text>
+	<text x="1637.64" y="972.99" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">2.6</text>
+	<text x="5170.14" y="1261.35" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">37.5</text>
+	<text x="2690.28" y="1549.53" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">13.0</text>
+	<text x="3044.52" y="1837.89" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">16.5</text>
+	<text x="3074.94" y="2126.07" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">16.8</text>
+	<text x="1758.96" y="2414.43" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">3.8</text>
+	<text x="2042.46" y="2702.79" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">6.6</text>
+	<text x="1627.38" y="2990.97" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">2.5</text>
+	<text x="1285.92" y="684.63" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Alta</text>
+	<text x="1285.92" y="972.99" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Media-alta</text>
+	<text x="1285.92" y="1261.35" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Media-media</text>
+	<text x="1285.92" y="1549.53" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Media-baja</text>
+	<text x="1285.92" y="1837.89" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Trabajadora/obrera</text>
+	<text x="1285.92" y="2126.07" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Baja</text>
+	<text x="1285.92" y="2414.43" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Pobre</text>
+	<text x="1285.92" y="2702.79" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">Otras respuestas</text>
+	<text x="1285.92" y="2990.97" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">No sabe / no contesta</text>
+	<line x1="1310.94" y1="3071.34" x2="5562.00" y2="3071.34" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<line x1="1310.94" y1="3071.34" x2="1310.94" y2="3121.38" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="1310.94" y="3216.24" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">0</text>
+	<line x1="2323.08" y1="3071.34" x2="2323.08" y2="3121.38" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="2323.08" y="3216.24" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">10</text>
+	<line x1="3335.22" y1="3071.34" x2="3335.22" y2="3121.38" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="3335.22" y="3216.24" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">20</text>
+	<line x1="4347.36" y1="3071.34" x2="4347.36" y2="3121.38" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="4347.36" y="3216.24" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">30</text>
+	<line x1="5359.50" y1="3071.34" x2="5359.50" y2="3121.38" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="5359.50" y="3216.24" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">40</text>
+	<text x="219.60" y="3357.79" style="font-family:'Helvetica';font-size:75.06px;fill:#808080">Fuente: CIS, Barómetro de octubre de 2026 (estudio 3582, pregunta 36), N = 5.024.</text>
+	<text x="219.60" y="482.76" style="font-family:'Helvetica';font-size:99.90px;fill:#606060">% de personas entrevistadas, respuesta espontánea</text>
+	<text x="219.60" y="324.47" style="font-family:'Helvetica';font-size:149.94px;fill:#000000">¿A qué clase social diría que pertenece?</text>
+</svg>

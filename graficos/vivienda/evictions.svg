@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.000in" viewBox="0 0 5760 3600" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3600" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3600.00" style="fill:#FFFFFF"/>
+	<rect x="3.60" y="3.60" width="5752.80" height="3592.80" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<rect x="660.78" y="534.42" width="4901.22" height="2461.86" style="fill:#FFFFFF"/>
+	<rect x="664.38" y="538.02" width="4894.02" height="2454.66" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2996.28" x2="2221.92" y2="2967.48" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2942.28" x2="2221.92" y2="2913.48" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2888.28" x2="2221.92" y2="2859.48" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2834.28" x2="2221.92" y2="2805.48" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2780.46" x2="2221.92" y2="2751.66" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2726.46" x2="2221.92" y2="2697.66" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2672.46" x2="2221.92" y2="2643.66" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2618.46" x2="2221.92" y2="2589.66" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2564.46" x2="2221.92" y2="2535.66" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2510.64" x2="2221.92" y2="2481.84" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2456.64" x2="2221.92" y2="2427.84" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2402.64" x2="2221.92" y2="2373.84" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2348.64" x2="2221.92" y2="2319.84" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2294.64" x2="2221.92" y2="2265.84" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2240.64" x2="2221.92" y2="2211.84" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2186.82" x2="2221.92" y2="2158.02" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2132.82" x2="2221.92" y2="2104.02" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2078.82" x2="2221.92" y2="2050.02" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="2024.82" x2="2221.92" y2="1996.02" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1970.82" x2="2221.92" y2="1942.02" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1917.00" x2="2221.92" y2="1888.20" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1863.00" x2="2221.92" y2="1834.20" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1809.00" x2="2221.92" y2="1780.20" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1755.00" x2="2221.92" y2="1726.20" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1701.00" x2="2221.92" y2="1672.20" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1647.18" x2="2221.92" y2="1618.38" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1593.18" x2="2221.92" y2="1564.38" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1539.18" x2="2221.92" y2="1510.38" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1485.18" x2="2221.92" y2="1456.38" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1431.18" x2="2221.92" y2="1402.38" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1377.18" x2="2221.92" y2="1348.38" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1323.36" x2="2221.92" y2="1294.56" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1269.36" x2="2221.92" y2="1240.56" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1215.36" x2="2221.92" y2="1186.56" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1161.36" x2="2221.92" y2="1132.56" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1107.36" x2="2221.92" y2="1078.56" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="1053.54" x2="2221.92" y2="1024.74" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="999.54" x2="2221.92" y2="970.74" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="945.54" x2="2221.92" y2="916.74" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="891.54" x2="2221.92" y2="862.74" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="837.54" x2="2221.92" y2="808.74" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="783.54" x2="2221.92" y2="754.74" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="729.72" x2="2221.92" y2="700.92" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="675.72" x2="2221.92" y2="646.92" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="621.72" x2="2221.92" y2="592.92" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="2221.92" y1="567.72" x2="2221.92" y2="538.92" style="stroke:#909090;stroke-width:7.20"/>
+	<rect x="660.78" y="534.42" width="72.54" height="2415.60" style="fill:#EDEDED"/>
+	<rect x="660.78" y="534.42" width="72.54" height="2415.60" style="fill:none;stroke:#E8E8E8;stroke-width:0.00"/>
+	<rect x="2621.16" y="534.42" width="72.72" height="2415.60" style="fill:#EDEDED"/>
+	<rect x="2621.16" y="534.42" width="72.72" height="2415.60" style="fill:none;stroke:#E8E8E8;stroke-width:0.00"/>
+	<rect x="2693.88" y="534.42" width="72.54" height="2415.60" style="fill:#EDEDED"/>
+	<rect x="2693.88" y="534.42" width="72.54" height="2415.60" style="fill:none;stroke:#E8E8E8;stroke-width:0.00"/>
+	<rect x="2766.42" y="534.42" width="72.72" height="2415.60" style="fill:#EDEDED"/>
+	<rect x="2766.42" y="534.42" width="72.72" height="2415.60" style="fill:none;stroke:#E8E8E8;stroke-width:0.00"/>
+	<path d=" M696.96 598.68 L769.50 766.80 L842.22 1447.74 L914.76 872.10 L987.30 717.48 L1060.02 685.62 L1132.56 1338.84 L1205.28 834.48 L1277.82 671.04 L1350.36 686.70 L1423.08 1363.68 L1495.62 943.20 L1568.34 934.56 L1640.88 727.56 L1713.42 1482.84 L1786.14 1042.20 L1858.68 890.10 L1931.40 913.86 L2003.94 1551.42 L2076.48 1107.18 L2149.20 1028.88 L2221.74 878.40 L2294.46 1555.38 L2367.00 1130.58 L2439.54 1072.62 L2512.26 1177.38 L2584.80 1721.34 L2657.52 1306.08 L2730.06 1782.72 L2802.60 2783.16 L2875.32 2093.04 L2947.86 1589.94 L3020.58 1625.76 L3093.12 1552.14 L3165.66 1904.22 L3238.38 1722.78 L3310.92 1612.80 L3383.64 1643.76 L3456.18 2056.68 L3528.72 1865.34 L3601.44 2155.50 L3673.98 2070.90 L3746.70 2289.06 L3819.24 2065.14 L3891.78 2053.44 L3964.50 2109.42 L4037.04 2309.22 L4109.76 2106.90 L4182.30 2064.24 L4254.84 2109.42 L4327.56 2365.74 L4400.10 2297.16 L4472.82 2466.36 L4545.36 2409.84" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:16.20"/>
+	<path d=" M696.96 1592.82 L769.50 1678.68 L842.22 2086.92 L914.76 1835.46 L987.30 1749.06 L1060.02 1744.92 L1132.56 2122.92 L1205.28 1830.06 L1277.82 1752.30 L1350.36 1759.50 L1423.08 2099.88 L1495.62 1879.74 L1568.34 1853.28 L1640.88 1752.30 L1713.42 2142.36 L1786.14 1922.94 L1858.68 1789.20 L1931.40 1756.08 L2003.94 2108.34 L2076.48 1839.06 L2149.20 1776.24 L2221.74 1683.00 L2294.46 2042.10 L2367.00 1795.86 L2439.54 1705.68 L2512.26 1754.82 L2584.80 2109.78 L2657.52 1825.74 L2730.06 2117.16 L2802.60 2827.80 L2875.32 2323.26 L2947.86 1978.38 L3020.58 2000.16 L3093.12 1980.18 L3165.66 2225.52 L3238.38 2093.04 L3310.92 2029.14 L3383.64 1999.44 L3456.18 2291.22 L3528.72 2155.14 L3601.44 2363.22 L3673.98 2309.22 L3746.70 2445.48 L3819.24 2306.16 L3891.78 2292.66 L3964.50 2240.64 L4037.04 2468.88 L4109.76 2315.34 L4182.30 2268.54 L4254.84 2310.12 L4327.56 2517.66 L4400.10 2492.10 L4472.82 2678.58 L4545.36 2679.12" stroke-linejoin="round" style="fill:none;stroke:#CC8500;stroke-width:16.20"/>
+	<path d=" M696.96 2068.38 L769.50 2159.10 L842.22 2376.72 L914.76 2078.64 L987.30 2018.16 L1060.02 1995.12 L1132.56 2250.18 L1205.28 2049.30 L1277.82 1962.36 L1350.36 1969.38 L1423.08 2265.30 L1495.62 2073.60 L1568.34 2108.16 L1640.88 2014.74 L1713.42 2346.30 L1786.14 2142.90 L1858.68 2136.96 L1931.40 2201.58 L2003.94 2459.34 L2076.48 2305.44 L2149.20 2301.48 L2221.74 2265.12 L2294.46 2539.08 L2367.00 2406.96 L2439.54 2424.60 L2512.26 2489.76 L2584.80 2644.92 L2657.52 2527.02 L2730.06 2661.30 L2802.60 2914.02 L2875.32 2761.20 L2947.86 2629.08 L3020.58 2642.40 L3093.12 2606.04 L3165.66 2684.16 L3238.38 2647.80 L3310.92 2617.38 L3383.64 2663.10 L3456.18 2765.34 L3528.72 2727.00 L3601.44 2792.16 L3673.98 2769.30 L3746.70 2833.92 L3819.24 2770.02 L3891.78 2775.24 L3964.50 2772.72 L4037.04 2838.24 L4109.76 2801.70 L4182.30 2806.56 L4254.84 2803.14 L4327.56 2847.78 L4400.10 2818.08 L4472.82 2832.84 L4545.36 2816.28" stroke-linejoin="round" style="fill:none;stroke:#2E7D50;stroke-width:16.20"/>
+	<path d=" M696.96 2837.88 L769.50 2829.24 L842.22 2884.32 L914.76 2858.22 L987.30 2850.48 L1060.02 2845.80 L1132.56 2866.14 L1205.28 2855.34 L1277.82 2856.60 L1350.36 2858.22 L1423.08 2898.90 L1495.62 2890.08 L1568.34 2873.34 L1640.88 2860.74 L1713.42 2894.40 L1786.14 2876.58 L1858.68 2864.34 L1931.40 2856.42 L2003.94 2883.78 L2076.48 2862.90 L2149.20 2851.56 L2221.74 2830.68 L2294.46 2874.60 L2367.00 2828.16 L2439.54 2842.74 L2512.26 2833.20 L2584.80 2866.86 L2657.52 2853.72 L2730.06 2904.66 L2802.60 2941.74 L2875.32 2908.80 L2947.86 2882.88 L3020.58 2883.60 L3093.12 2866.32 L3165.66 2894.94 L3238.38 2882.34 L3310.92 2866.50 L3383.64 2881.62 L3456.18 2900.34 L3528.72 2883.42 L3601.44 2900.52 L3673.98 2892.60 L3746.70 2909.88 L3819.24 2889.36 L3891.78 2885.76 L3964.50 2996.46 L4037.04 2902.32 L4109.76 2890.08 L4182.30 2889.72 L4254.84 2896.56 L4327.56 2900.52 L4400.10 2887.20 L4472.82 2855.34 L4545.36 2814.84" stroke-linejoin="round" style="fill:none;stroke:#6A3D9A;stroke-width:16.20"/>
+	<text x="4608.90" y="2444.67" style="font-family:'Helvetica';font-size:99.90px;fill:#800020">Total</text>
+	<text x="4608.90" y="2714.13" style="font-family:'Helvetica';font-size:99.90px;fill:#CC8500">Alquiler (LAU)</text>
+	<text x="4608.90" y="2851.11" style="font-family:'Helvetica';font-size:99.90px;fill:#2E7D50">Ejecución hipotecaria</text>
+	<text x="4608.90" y="2849.67" style="font-family:'Helvetica';font-size:99.90px;fill:#6A3D9a">Otros</text>
+	<line x1="660.78" y1="2950.02" x2="610.74" y2="2950.02" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="585.72" y="2985.03" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">0</text>
+	<line x1="660.78" y1="2346.12" x2="610.74" y2="2346.12" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="585.72" y="2381.13" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">5.000</text>
+	<line x1="660.78" y1="1742.22" x2="610.74" y2="1742.22" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="585.72" y="1777.23" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">10.000</text>
+	<line x1="660.78" y1="1138.32" x2="610.74" y2="1138.32" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="585.72" y="1173.33" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">15.000</text>
+	<line x1="660.78" y1="534.42" x2="610.74" y2="534.42" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="585.72" y="569.43" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">20.000</text>
+	<line x1="660.78" y1="2996.28" x2="5562.00" y2="2996.28" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<line x1="987.48" y1="2996.28" x2="987.48" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="987.48" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2014</text>
+	<line x1="1568.34" y1="2996.28" x2="1568.34" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="1568.34" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2016</text>
+	<line x1="2149.20" y1="2996.28" x2="2149.20" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="2149.20" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2018</text>
+	<line x1="2730.06" y1="2996.28" x2="2730.06" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="2730.06" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="3311.10" y1="2996.28" x2="3311.10" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="3311.10" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="3891.96" y1="2996.28" x2="3891.96" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="3891.96" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2024</text>
+	<line x1="4472.82" y1="2996.28" x2="4472.82" y2="3046.32" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="4472.82" y="3141.18" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="middle">2026</text>
+	<text x="219.60" y="3282.73" style="font-family:'Helvetica';font-size:75.06px;fill:#808080">Fuente: CGPJ, Efectos de la crisis en los órganos judiciales (2T 2026).</text>
+	<text x="219.60" y="3357.79" style="font-family:'Helvetica';font-size:75.06px;fill:#808080">Barras grises: recesiones de la zona euro (CEPR-EABCN). Línea discontinua: junio de 2018.</text>
+	<text x="219.60" y="482.76" style="font-family:'Helvetica';font-size:99.90px;fill:#606060">Número de lanzamientos por trimestre</text>
+	<text x="219.60" y="324.47" style="font-family:'Helvetica';font-size:149.94px;fill:#000000">Lanzamientos practicados, por causa</text>
+</svg>

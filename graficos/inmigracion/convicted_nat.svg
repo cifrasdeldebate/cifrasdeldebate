@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.000in" viewBox="0 0 5760 3600" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3600" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3600.00" style="fill:#FFFFFF"/>
+	<rect x="3.60" y="3.60" width="5752.80" height="3592.80" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<rect x="719.10" y="534.42" width="4842.90" height="2636.82" style="fill:#FFFFFF"/>
+	<rect x="722.70" y="538.02" width="4835.70" height="2629.62" style="fill:none;stroke:#FFFFFF;stroke-width:7.20"/>
+	<line x1="3140.46" y1="3171.24" x2="3140.46" y2="3142.44" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="3117.24" x2="3140.46" y2="3088.44" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="3063.42" x2="3140.46" y2="3034.62" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="3009.42" x2="3140.46" y2="2980.62" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2955.42" x2="3140.46" y2="2926.62" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2901.42" x2="3140.46" y2="2872.62" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2847.42" x2="3140.46" y2="2818.62" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2793.60" x2="3140.46" y2="2764.80" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2739.60" x2="3140.46" y2="2710.80" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2685.60" x2="3140.46" y2="2656.80" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2631.60" x2="3140.46" y2="2602.80" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2577.60" x2="3140.46" y2="2548.80" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2523.60" x2="3140.46" y2="2494.80" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2469.78" x2="3140.46" y2="2440.98" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2415.78" x2="3140.46" y2="2386.98" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2361.78" x2="3140.46" y2="2332.98" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2307.78" x2="3140.46" y2="2278.98" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2253.78" x2="3140.46" y2="2224.98" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2199.96" x2="3140.46" y2="2171.16" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2145.96" x2="3140.46" y2="2117.16" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2091.96" x2="3140.46" y2="2063.16" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="2037.96" x2="3140.46" y2="2009.16" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1983.96" x2="3140.46" y2="1955.16" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1929.96" x2="3140.46" y2="1901.16" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1876.14" x2="3140.46" y2="1847.34" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1822.14" x2="3140.46" y2="1793.34" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1768.14" x2="3140.46" y2="1739.34" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1714.14" x2="3140.46" y2="1685.34" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1660.14" x2="3140.46" y2="1631.34" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1606.32" x2="3140.46" y2="1577.52" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1552.32" x2="3140.46" y2="1523.52" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1498.32" x2="3140.46" y2="1469.52" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1444.32" x2="3140.46" y2="1415.52" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1390.32" x2="3140.46" y2="1361.52" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1336.32" x2="3140.46" y2="1307.52" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1282.50" x2="3140.46" y2="1253.70" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1228.50" x2="3140.46" y2="1199.70" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1174.50" x2="3140.46" y2="1145.70" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1120.50" x2="3140.46" y2="1091.70" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1066.50" x2="3140.46" y2="1037.70" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="1012.68" x2="3140.46" y2="983.88" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="958.68" x2="3140.46" y2="929.88" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="904.68" x2="3140.46" y2="875.88" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="850.68" x2="3140.46" y2="821.88" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="796.68" x2="3140.46" y2="767.88" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="742.86" x2="3140.46" y2="714.06" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="688.86" x2="3140.46" y2="660.06" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="634.86" x2="3140.46" y2="606.06" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="3140.46" y1="580.86" x2="3140.46" y2="552.06" style="stroke:#909090;stroke-width:7.20"/>
+	<line x1="719.10" y1="3171.24" x2="669.06" y2="3171.24" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="3206.25" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">0</text>
+	<line x1="719.10" y1="2731.86" x2="669.06" y2="2731.86" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="2766.87" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">50.000</text>
+	<line x1="719.10" y1="2292.30" x2="669.06" y2="2292.30" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="2327.31" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">100.000</text>
+	<line x1="719.10" y1="1852.92" x2="669.06" y2="1852.92" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="1887.93" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">150.000</text>
+	<line x1="719.10" y1="1413.36" x2="669.06" y2="1413.36" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="1448.37" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">200.000</text>
+	<line x1="719.10" y1="973.80" x2="669.06" y2="973.80" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="1008.81" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">250.000</text>
+	<line x1="719.10" y1="534.42" x2="669.06" y2="534.42" style="stroke:#000000;stroke-width:7.20"/>
+	<text x="644.04" y="569.43" style="font-family:'Helvetica';font-size:99.90px;fill:#505050" text-anchor="end">300.000</text>
+	<line x1="719.10" y1="3171.24" x2="5562.00" y2="3171.24" style="stroke:#A0A0A0;stroke-width:7.20"/>
+	<text x="219.60" y="3282.73" style="font-family:'Helvetica';font-size:75.06px;fill:#808080">Fuente: INE, Estadística de Condenados: Adultos, tabla 25704.</text>
+	<text x="219.60" y="3357.79" style="font-family:'Helvetica';font-size:75.06px;fill:#808080">Barras grises: recesiones de la zona euro (CEPR-EABCN). Línea discontinua: 2018.</text>
+	<text x="219.60" y="482.76" style="font-family:'Helvetica';font-size:99.90px;fill:#606060">Número de personas condenadas al año</text>
+	<text x="219.60" y="324.47" style="font-family:'Helvetica';font-size:149.94px;fill:#000000">Personas adultas condenadas en sentencia firme, por nacionalidad</text>
+</svg>

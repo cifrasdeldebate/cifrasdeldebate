@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="562.32" y="642.78" width="4742.28" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="566.28" y="646.74" width="4734.36" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<path d=" M562.14 1402.56 L1070.28 1466.82 L1578.42 1337.58 L2086.56 1245.24 L2594.70 970.74 L3102.66 927.90 L3610.80 894.96 L3949.56 926.64 L4288.32 960.48" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<circle cx="562.14" cy="1402.56" r="26.64" style="fill:#800020"/>
+	<circle cx="562.14" cy="1402.56" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="1070.28" cy="1466.82" r="26.64" style="fill:#800020"/>
+	<circle cx="1070.28" cy="1466.82" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="1578.42" cy="1337.58" r="26.64" style="fill:#800020"/>
+	<circle cx="1578.42" cy="1337.58" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="2086.56" cy="1245.24" r="26.64" style="fill:#800020"/>
+	<circle cx="2086.56" cy="1245.24" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="2594.70" cy="970.74" r="26.64" style="fill:#800020"/>
+	<circle cx="2594.70" cy="970.74" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="3102.66" cy="927.90" r="26.64" style="fill:#800020"/>
+	<circle cx="3102.66" cy="927.90" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="3610.80" cy="894.96" r="26.64" style="fill:#800020"/>
+	<circle cx="3610.80" cy="894.96" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="3949.56" cy="926.64" r="26.64" style="fill:#800020"/>
+	<circle cx="3949.56" cy="926.64" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<circle cx="4288.32" cy="960.48" r="26.64" style="fill:#800020"/>
+	<circle cx="4288.32" cy="960.48" r="20.70" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<path d=" M562.14 1963.80 L1070.28 1999.98 L1578.42 1900.26 L2086.56 1791.90 L2594.70 1523.70 L3102.66 1503.72 L3610.80 1456.56 L3949.56 1502.46 L4288.32 1530.90" stroke-linejoin="round" style="fill:none;stroke:#CC8500;stroke-width:31.68"/>
+	<circle cx="562.14" cy="1963.80" r="26.64" style="fill:#CC8500"/>
+	<circle cx="562.14" cy="1963.80" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="1070.28" cy="1999.98" r="26.64" style="fill:#CC8500"/>
+	<circle cx="1070.28" cy="1999.98" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="1578.42" cy="1900.26" r="26.64" style="fill:#CC8500"/>
+	<circle cx="1578.42" cy="1900.26" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="2086.56" cy="1791.90" r="26.64" style="fill:#CC8500"/>
+	<circle cx="2086.56" cy="1791.90" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="2594.70" cy="1523.70" r="26.64" style="fill:#CC8500"/>
+	<circle cx="2594.70" cy="1523.70" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="3102.66" cy="1503.72" r="26.64" style="fill:#CC8500"/>
+	<circle cx="3102.66" cy="1503.72" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="3610.80" cy="1456.56" r="26.64" style="fill:#CC8500"/>
+	<circle cx="3610.80" cy="1456.56" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="3949.56" cy="1502.46" r="26.64" style="fill:#CC8500"/>
+	<circle cx="3949.56" cy="1502.46" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<circle cx="4288.32" cy="1530.90" r="26.64" style="fill:#CC8500"/>
+	<circle cx="4288.32" cy="1530.90" r="20.70" style="fill:none;stroke:#CC8500;stroke-width:11.88"/>
+	<path d=" M562.14 2697.30 L1070.28 2714.58 L1578.42 2631.96 L2086.56 2560.14 L2594.70 2412.18 L3102.66 2378.70 L3610.80 2293.38 L3949.56 2370.24 L4288.32 2350.44" stroke-linejoin="round" style="fill:none;stroke:#6A3D9A;stroke-width:31.68"/>
+	<circle cx="562.14" cy="2697.30" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="562.14" cy="2697.30" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="1070.28" cy="2714.58" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="1070.28" cy="2714.58" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="1578.42" cy="2631.96" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="1578.42" cy="2631.96" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="2086.56" cy="2560.14" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="2086.56" cy="2560.14" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="2594.70" cy="2412.18" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="2594.70" cy="2412.18" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="3102.66" cy="2378.70" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="3102.66" cy="2378.70" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="3610.80" cy="2293.38" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="3610.80" cy="2293.38" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="3949.56" cy="2370.24" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="3949.56" cy="2370.24" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<circle cx="4288.32" cy="2350.44" r="26.64" style="fill:#6A3D9A"/>
+	<circle cx="4288.32" cy="2350.44" r="20.70" style="fill:none;stroke:#6A3D9A;stroke-width:11.88"/>
+	<text x="4358.16" y="1013.27" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">10% más rico</text>
+	<text x="4358.16" y="1583.87" style="font-family:'Helvetica';font-size:151.20px;fill:#CC8500">5% más rico</text>
+	<text x="4358.16" y="2403.41" style="font-family:'Helvetica';font-size:151.20px;fill:#6A3D9a">1% más rico</text>
+	<line x1="562.32" y1="3309.66" x2="507.24" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="562.32" y1="2865.24" x2="507.24" y2="2865.24" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2918.21" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">10</text>
+	<line x1="562.32" y1="2420.82" x2="507.24" y2="2420.82" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2473.79" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">20</text>
+	<line x1="562.32" y1="1976.22" x2="507.24" y2="1976.22" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2029.19" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">30</text>
+	<line x1="562.32" y1="1531.80" x2="507.24" y2="1531.80" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1584.77" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">40</text>
+	<line x1="562.32" y1="1087.38" x2="507.24" y2="1087.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1140.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">50</text>
+	<line x1="562.32" y1="642.78" x2="507.24" y2="642.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="695.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">60</text>
+	<line x1="562.32" y1="3309.66" x2="5304.60" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="562.32" y1="3309.66" x2="562.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="562.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2002</text>
+	<line x1="1578.60" y1="3309.66" x2="1578.60" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1578.60" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2008</text>
+	<line x1="2594.70" y1="3309.66" x2="2594.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2594.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2014</text>
+	<line x1="3610.98" y1="3309.66" x2="3610.98" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3610.98" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="4288.32" y1="3309.66" x2="4288.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4288.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Banco de España, Encuesta Financiera de las Familias. Último dato: 2024.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">% de la riqueza neta total</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">¿Cuánta riqueza acumulan los más ricos?</text>
+</svg>

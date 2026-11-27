@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4653.90" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4645.98" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="2385.18" width="237.78" height="924.48" style="fill:#99334D"/>
+	<rect x="650.70" y="2385.18" width="237.78" height="924.48" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="990.36" y="2355.30" width="237.78" height="954.36" style="fill:#99334D"/>
+	<rect x="990.36" y="2355.30" width="237.78" height="954.36" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1330.02" y="2087.46" width="237.78" height="1222.20" style="fill:#99334D"/>
+	<rect x="1330.02" y="2087.46" width="237.78" height="1222.20" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1669.68" y="1968.84" width="237.78" height="1340.82" style="fill:#99334D"/>
+	<rect x="1669.68" y="1968.84" width="237.78" height="1340.82" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2009.52" y="1732.14" width="237.78" height="1577.52" style="fill:#99334D"/>
+	<rect x="2009.52" y="1732.14" width="237.78" height="1577.52" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2349.18" y="1812.60" width="237.78" height="1497.06" style="fill:#99334D"/>
+	<rect x="2349.18" y="1812.60" width="237.78" height="1497.06" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2688.84" y="1862.46" width="237.78" height="1447.20" style="fill:#99334D"/>
+	<rect x="2688.84" y="1862.46" width="237.78" height="1447.20" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3028.50" y="1988.64" width="237.78" height="1321.02" style="fill:#99334D"/>
+	<rect x="3028.50" y="1988.64" width="237.78" height="1321.02" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3368.34" y="2041.38" width="237.78" height="1268.28" style="fill:#99334D"/>
+	<rect x="3368.34" y="2041.38" width="237.78" height="1268.28" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3708.00" y="2219.22" width="237.78" height="1090.44" style="fill:#99334D"/>
+	<rect x="3708.00" y="2219.22" width="237.78" height="1090.44" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4047.66" y="717.30" width="237.78" height="2592.36" style="fill:#99334D"/>
+	<rect x="4047.66" y="717.30" width="237.78" height="2592.36" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4387.32" y="957.42" width="237.78" height="2352.24" style="fill:#99334D"/>
+	<rect x="4387.32" y="957.42" width="237.78" height="2352.24" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4727.16" y="1194.48" width="237.78" height="2115.18" style="fill:#99334D"/>
+	<rect x="4727.16" y="1194.48" width="237.78" height="2115.18" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="5066.82" y="1014.30" width="237.78" height="2295.36" style="fill:#99334D"/>
+	<rect x="5066.82" y="1014.30" width="237.78" height="2295.36" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="650.70" y1="2642.94" x2="595.62" y2="2642.94" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2695.91" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">40</text>
+	<line x1="650.70" y1="1976.22" x2="595.62" y2="1976.22" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2029.19" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">80</text>
+	<line x1="650.70" y1="1309.50" x2="595.62" y2="1309.50" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1362.47" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">120</text>
+	<line x1="650.70" y1="642.78" x2="595.62" y2="642.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="695.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">160</text>
+	<line x1="650.70" y1="3309.66" x2="5304.60" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="769.50" y1="3309.66" x2="769.50" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="769.50" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2011</text>
+	<line x1="1449.00" y1="3309.66" x2="1449.00" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1449.00" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2013</text>
+	<line x1="2128.32" y1="3309.66" x2="2128.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2128.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2015</text>
+	<line x1="2807.82" y1="3309.66" x2="2807.82" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2807.82" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2017</text>
+	<line x1="3487.14" y1="3309.66" x2="3487.14" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3487.14" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
+	<line x1="4166.64" y1="3309.66" x2="4166.64" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4166.64" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
+	<line x1="4845.96" y1="3309.66" x2="4845.96" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4845.96" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: INE vía Eurostat. Total 2011-2024: 1,32 millones de salidas (sin descontar retornos).</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Miles de emigraciones al año</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Españoles que se van al extranjero</text>
+</svg>

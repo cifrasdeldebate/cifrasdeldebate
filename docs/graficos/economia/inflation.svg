@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="562.32" y="642.78" width="4742.28" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="566.28" y="646.74" width="4734.36" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<line x1="562.32" y1="2928.78" x2="5304.60" y2="2928.78" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<path d=" M562.14 2814.48 L603.90 2719.26 L645.48 2700.18 L687.06 2719.26 L728.64 2528.82 L770.22 2490.66 L811.80 2509.74 L853.38 2509.74 L894.96 2490.66 L936.54 2490.66 L978.30 2604.96 L1019.88 2700.18 L1061.46 2738.34 L1103.04 2719.26 L1144.62 2681.10 L1186.20 2643.12 L1227.78 2776.50 L1269.36 2852.64 L1310.94 2833.56 L1352.52 2871.72 L1394.28 2909.70 L1435.86 2909.70 L1477.44 2852.64 L1519.02 2776.50 L1560.60 2719.26 L1602.18 2795.40 L1643.76 2928.78 L1685.34 3062.16 L1726.92 3100.32 L1768.68 2986.02 L1810.26 3043.08 L1851.84 3024.00 L1893.42 3005.10 L1935.00 3081.24 L1976.58 3081.24 L2018.16 3024.00 L2059.74 2833.56 L2101.32 2928.78 L2142.90 2681.10 L2184.66 2509.74 L2226.24 2414.52 L2267.82 2414.52 L2309.40 2376.36 L2350.98 2300.22 L2392.56 2166.84 L2434.14 1900.26 L2475.72 1881.18 L2517.30 1690.56 L2559.06 1766.88 L2600.64 1481.04 L2642.22 1062.00 L2683.80 1347.66 L2725.38 1271.52 L2766.96 985.86 L2808.54 871.56 L2850.12 928.62 L2891.70 1233.54 L2933.28 1538.28 L2975.04 1633.50 L3016.62 1843.02 L3058.20 1804.86 L3099.78 1785.96 L3141.36 2300.22 L3182.94 2147.76 L3224.52 2319.30 L3266.10 2566.98 L3307.68 2490.66 L3349.44 2433.60 L3391.02 2262.06 L3432.60 2262.06 L3474.18 2319.30 L3515.76 2338.38 L3557.34 2281.14 L3598.92 2395.44 L3640.50 2319.30 L3682.08 2300.22 L3723.66 2242.98 L3765.42 2281.14 L3807.00 2395.44 L3848.58 2490.66 L3890.16 2643.12 L3931.74 2585.88 L3973.32 2471.58 L4014.90 2395.44 L4056.48 2376.36 L4098.06 2357.28 L4139.82 2490.66 L4181.40 2509.74 L4222.98 2547.90 L4264.56 2490.66 L4306.14 2414.52 L4347.72 2414.52 L4389.30 2357.28 L4430.88 2338.38 L4472.46 2357.28 L4514.04 2376.36 L4555.80 2490.66 L4597.38 2490.66 L4638.96 2281.14 L4680.54 2319.30 L4722.12 2319.30 L4763.70 2319.30 L4805.28 2242.98 L4846.86 2109.78 L4888.44 1995.48 L4930.20 1995.48 L4971.78 2147.76" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<text x="5041.62" y="2200.73" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">4.1 %</text>
+	<line x1="562.32" y1="3309.66" x2="507.24" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">-2</text>
+	<line x1="562.32" y1="2928.78" x2="507.24" y2="2928.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2981.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="562.32" y1="2547.72" x2="507.24" y2="2547.72" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2600.69" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">2</text>
+	<line x1="562.32" y1="2166.84" x2="507.24" y2="2166.84" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2219.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">4</text>
+	<line x1="562.32" y1="1785.78" x2="507.24" y2="1785.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1838.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">6</text>
+	<line x1="562.32" y1="1404.72" x2="507.24" y2="1404.72" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1457.68" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">8</text>
+	<line x1="562.32" y1="1023.84" x2="507.24" y2="1023.84" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1076.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">10</text>
+	<line x1="562.32" y1="642.78" x2="507.24" y2="642.78" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="695.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">12</text>
+	<line x1="562.32" y1="3309.66" x2="5304.60" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="562.32" y1="3309.66" x2="562.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="562.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2018</text>
+	<line x1="1061.46" y1="3309.66" x2="1061.46" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1061.46" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
+	<line x1="1560.60" y1="3309.66" x2="1560.60" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1560.60" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="2059.92" y1="3309.66" x2="2059.92" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2059.92" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
+	<line x1="2559.06" y1="3309.66" x2="2559.06" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2559.06" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="3058.20" y1="3309.66" x2="3058.20" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3058.20" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
+	<line x1="3557.52" y1="3309.66" x2="3557.52" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3557.52" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<line x1="4056.66" y1="3309.66" x2="4056.66" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4056.66" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
+	<line x1="4555.80" y1="3309.66" x2="4555.80" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4555.80" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2026</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: INE, Índice de Precios de Consumo.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">IPC, variación anual en %</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Inflación</text>
+</svg>
