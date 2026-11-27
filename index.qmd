@@ -17,8 +17,8 @@ q <- read_insults()
 :::
 
 <div class="toggle">
-<button class="on" data-mode="ver">Solo las verificables</button>
-<button data-mode="all">Todas las afirmaciones</button>
+<button class="on" data-mode="all">Todas las afirmaciones</button>
+<button data-mode="ver">Solo las verificables</button>
 </div>
 
 ```{r}
@@ -45,7 +45,7 @@ cat('<div class="cards">', cards, '</div>')
 </div>
 
 <script>
-document.body.dataset.mode = 'ver';
+document.body.dataset.mode = 'all';
 document.querySelectorAll('.toggle button').forEach(function (b) {
   b.addEventListener('click', function () {
     document.querySelectorAll('.toggle button').forEach(function (x) { x.classList.remove('on'); });

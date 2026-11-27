@@ -145,11 +145,11 @@ Cifras contrastadas con estadísticas oficiales de lo que dijeron los cuatro can
 </section>
 </div>
 <div class="toggle">
-<button class="on" data-mode="ver">
-Solo las verificables
-</button>
-<button data-mode="all">
+<button class="on" data-mode="all">
 Todas las afirmaciones
+</button>
+<button data-mode="ver">
+Solo las verificables
 </button>
 </div>
 <div class="cards">
@@ -379,7 +379,7 @@ Si encuentras alguno, o conoces un dato oficial para alguna de las afirmaciones 
 </p>
 </div>
 <script>
-document.body.dataset.mode = 'ver';
+document.body.dataset.mode = 'all';
 document.querySelectorAll('.toggle button').forEach(function (b) {
   b.addEventListener('click', function () {
     document.querySelectorAll('.toggle button').forEach(function (x) { x.classList.remove('on'); });
