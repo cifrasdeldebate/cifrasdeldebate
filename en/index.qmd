@@ -41,7 +41,7 @@ cat('<div class="cards">', cards, '</div>')
 
 <div class="about">
 <h3>About this website</h3>
-<p>Everything comes from the four-way debate of 26 November, which you can watch in full on <a href="https://www.youtube.com/watch?v=zciNSh50M18&t=7769s">YouTube</a> or read in the <a href="../documentos/transcripcion_debate.pdf">PDF transcript</a> (in Spanish), with every checked figure marked in the text.</p>
+<p>Everything comes from the four-way debate of 26 November, which you can watch in full on <a href="https://www.youtube.com/watch?v=zciNSh50M18&t=7769s">YouTube</a> or read in the <a href="../documentos/transcript_debate_en.pdf">PDF transcript</a> (English translation), with every checked figure marked in the text.</p>
 <p>I built this website with the help of Claude, an AI assistant: finding sources, downloading the data, and producing the charts and texts. I have checked myself that the sources, the figures and the references to each candidate are correct, and I have verified every quote against the video. Even so, it was done in very little time and there may be mistakes.</p>
 <p>If you find one, or know of an official figure for any of the claims listed as not verifiable, I would be very grateful if you got in touch. The idea is to keep completing this list together so that it reflects reality as closely as possible.</p>
 </div>

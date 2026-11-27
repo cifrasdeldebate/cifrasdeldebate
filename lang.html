@@ -25,7 +25,7 @@
     'Los datos': ['The figures', 'datos.html'],
     'Descalificaciones': ['Personal attacks', 'descalificaciones.html'],
     'Metodología': ['Methodology', 'metodologia.html'],
-    'Transcripción': ['Transcript (ES)', '../documentos/transcripcion_debate.pdf']
+    'Transcripción': ['Transcript', '../documentos/transcript_debate_en.pdf']
   };
   document.querySelectorAll('.navbar .nav-link').forEach(function (l) {
     var span = l.querySelector('.menu-text') || l;
@@ -40,7 +40,7 @@
   var foot = document.querySelector('.nav-footer-center');
   if (foot) {
     foot.innerHTML = '<a href="https://www.youtube.com/watch?v=zciNSh50M18&t=7769s">Debate video</a> · ' +
-      '<a href="../documentos/transcripcion_debate.pdf">Transcript (PDF, Spanish)</a> · ' +
+      '<a href="../documentos/transcript_debate_en.pdf">Transcript (PDF)</a> · ' +
       'Data: INE, Eurostat, Banco de España, ECB, OECD, CGPJ, MIVAU, Cadastre, Interior, Imserso, Equality, Education, CIS and Incasòl.';
   }
 })();
