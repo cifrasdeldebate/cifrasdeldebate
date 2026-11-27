@@ -1,8 +1,8 @@
 ---
 title: ""
----
 pagetitle: "¿Cuánto de lo que dijeron era cierto?"
 description: "Las cifras de los cuatro candidatos del debate del 26 de noviembre, contrastadas con estadísticas oficiales."
+---
 
 ```{r}
 source("R/helpers.R", encoding = "UTF-8")
