@@ -20,4 +20,4 @@ The same rule applies to all four candidates.
 
 **Percentages.** The main page shows two versions. The first uses all assessed claims as the denominator. The second uses only the verifiable ones, leaving out the "not verifiable" claims. The topic in which each candidate gave the most figures is calculated over their claims with figures, not over all their speaking time.
 
-**Charts.** All charts are built from the original series and are in Spanish. Only when a claim is false does the chart mark the candidate's figure with a black diamond.
+**Charts.** All charts are built from the original series. Only when a claim is false does the chart mark the candidate's figure with a black diamond.

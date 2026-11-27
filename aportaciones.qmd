@@ -1,0 +1,37 @@
+---
+title: "Aportaciones"
+---
+
+```{r}
+source("R/helpers.R", encoding = "UTF-8")
+```
+
+<p class="intro">¿Tienes un dato que confirma o desmiente lo que dijo un candidato? Envíalo y, si se puede comprobar, lo añadimos a la web con tu nombre.</p>
+
+Solo aceptamos aportaciones con esta forma:
+
+<div class="format">
+<b>[Candidato]</b> dijo <b>«[lo que dijo]»</b> (minuto <b>[mm:ss]</b>) y <b>[fuente]</b> lo <b>confirma</b> o lo <b>desmiente</b>.
+</div>
+
+Por ejemplo: *Feijóo dijo «90 desahucios diarios de media» (minuto 21:14) y la estadística de lanzamientos del CGPJ lo confirma: 94,5 al día entre julio de 2018 y junio de 2026.*
+
+**Normas**
+
+- Una afirmación por aportación, con el minuto exacto del vídeo.
+- La fuente tiene que ser pública y llevar enlace. Preferimos estadísticas oficiales (INE, Eurostat, Banco de España, ministerios…); los estudios de partidos, sindicatos, empresas u ONG no cambian un veredicto.
+- Hay que poner nombre y apellidos, que se publicarán junto a la aportación.
+- No se publican opiniones, insultos ni aportaciones sin fuente.
+- Revisamos cada aportación antes de publicarla. Si cambia un veredicto, lo indicamos.
+
+```{r}
+#| output: asis
+cat(form_html())
+```
+
+## Aportaciones publicadas
+
+```{r}
+#| output: asis
+cat(contrib_html())
+```

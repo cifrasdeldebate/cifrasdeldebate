@@ -1,0 +1,41 @@
+---
+title: "Contributions"
+lang: en
+---
+
+```{r}
+lang <- "en"
+source("../R/helpers.R", encoding = "UTF-8")
+```
+
+<p class="intro">Do you have a figure that confirms or refutes what a candidate said? Send it and, if it can be checked, we will add it to the website with your name.</p>
+
+We only accept contributions in this form:
+
+<div class="format">
+<b>[Candidate]</b> said <b>“[what they said]”</b> (minute <b>[mm:ss]</b>) and <b>[source]</b> <b>confirms</b> or <b>refutes</b> it.
+</div>
+
+For example: *Feijóo said "90 evictions a day on average" (minute 21:14) and the CGPJ eviction statistics confirm it: 94.5 a day between July 2018 and June 2026.*
+
+**Rules**
+
+- One claim per contribution, with the exact minute of the video.
+- The source must be public and include a link. We prefer official statistics (INE, Eurostat, Banco de España, government ministries…); studies by parties, trade unions, companies or NGOs do not change a verdict.
+- Full name is required and will be published with the contribution.
+- No opinions, insults or contributions without a source are published.
+- We review every contribution before publishing it. If it changes a verdict, we say so.
+
+The form is in Spanish; you can fill it in in English.
+
+```{r}
+#| output: asis
+cat(form_html())
+```
+
+## Published contributions
+
+```{r}
+#| output: asis
+cat(contrib_html())
+```

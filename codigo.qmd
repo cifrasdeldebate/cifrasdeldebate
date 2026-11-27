@@ -1,0 +1,33 @@
+---
+title: "Código"
+---
+
+```{r}
+source("R/helpers.R", encoding = "UTF-8")
+```
+
+<p class="intro">Todo el código de Stata con el que se descargan los datos oficiales, se comprueban las cifras y se hacen los gráficos de esta web. Cualquiera puede revisarlo o volver a ejecutarlo.</p>
+
+**Cómo usarlo**
+
+1. Copia cada archivo en una carpeta `code` y cambia la carpeta en `master.do` (la línea `global root`).
+2. Descarga a mano la tabla de la Encuesta Financiera de las Familias del Banco de España y guárdala como `graphs/bde/eff_data.xlsx`. El resto de datos se descarga solo desde las API de Eurostat y del INE, sin clave.
+3. Ejecuta `master.do`.
+
+Las cifras que vienen de fuentes sin API (CGPJ, Ministerio de Vivienda, Catastro, Interior, Seguridad Social, Agencia Tributaria…) no están aquí: su fuente aparece junto a cada afirmación en [Los datos](datos.html).
+
+<nav class="blocknav">
+<a href="#master">master</a>
+<a href="#style">style</a>
+<a href="#eurostat">eurostat</a>
+<a href="#ine">ine</a>
+<a href="#bde">bde</a>
+<a href="#verify">verify</a>
+<a href="#web">web</a>
+<a href="#web_en">web_en</a>
+</nav>
+
+```{r}
+#| output: asis
+cat(code_html())
+```

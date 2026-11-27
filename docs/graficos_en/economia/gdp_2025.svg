@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="983.70" y="642.78" width="4004.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="987.66" y="646.74" width="3996.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="983.70" y="880.38" width="3470.22" height="316.98" style="fill:#99334D"/>
+	<rect x="983.70" y="880.38" width="3470.22" height="316.98" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="983.70" y="1408.50" width="1868.58" height="316.98" style="fill:#4C71A3"/>
+	<rect x="983.70" y="1408.50" width="1868.58" height="316.98" style="fill:none;stroke:#1F4E8C;stroke-width:0.00"/>
+	<rect x="983.70" y="1936.62" width="1067.76" height="316.98" style="fill:#B7B7B7"/>
+	<rect x="983.70" y="1936.62" width="1067.76" height="316.98" style="fill:none;stroke:#A5A5A5;stroke-width:0.00"/>
+	<rect x="983.70" y="2464.74" width="800.82" height="316.80" style="fill:#B7B7B7"/>
+	<rect x="983.70" y="2464.74" width="800.82" height="316.80" style="fill:none;stroke:#A5A5A5;stroke-width:0.00"/>
+	<rect x="983.70" y="2992.86" width="266.94" height="316.80" style="fill:#B7B7B7"/>
+	<rect x="983.70" y="2992.86" width="266.94" height="316.80" style="fill:none;stroke:#A5A5A5;stroke-width:0.00"/>
+	<text x="4523.76" y="1091.93" style="font-family:'Helvetica';font-size:151.20px;fill:#404040">2.6%</text>
+	<text x="2922.12" y="1619.87" style="font-family:'Helvetica';font-size:151.20px;fill:#404040">1.4%</text>
+	<text x="2121.30" y="2147.99" style="font-family:'Helvetica';font-size:151.20px;fill:#404040">0.8%</text>
+	<text x="1854.36" y="2676.11" style="font-family:'Helvetica';font-size:151.20px;fill:#404040">0.6%</text>
+	<text x="1320.48" y="3204.23" style="font-family:'Helvetica';font-size:151.20px;fill:#404040">0.2%</text>
+	<text x="956.16" y="3204.23" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">Germany</text>
+	<text x="956.16" y="2676.11" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">Italy</text>
+	<text x="956.16" y="2147.99" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">France</text>
+	<text x="956.16" y="1619.87" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">EU-27</text>
+	<text x="956.16" y="1091.93" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">Spain</text>
+	<line x1="983.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="983.70" y1="3309.66" x2="983.70" y2="3364.74" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="983.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">0</text>
+	<line x1="2318.40" y1="3309.66" x2="2318.40" y2="3364.74" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="2318.40" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">1</text>
+	<line x1="3653.10" y1="3309.66" x2="3653.10" y2="3364.74" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="3653.10" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2</text>
+	<line x1="4987.80" y1="3309.66" x2="4987.80" y2="3364.74" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="4987.80" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">3</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Source: Eurostat (nama_10_gdp).</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">%</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">GDP growth in 2025</text>
+</svg>

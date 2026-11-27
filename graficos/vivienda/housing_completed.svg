@@ -6,75 +6,75 @@
 	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
 	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
 	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
-	<rect x="650.70" y="642.78" width="4653.90" height="2666.88" style="fill:#FFFFFF"/>
-	<rect x="654.66" y="646.74" width="4645.98" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
-	<rect x="650.70" y="1173.96" width="237.78" height="2135.70" style="fill:#99334D"/>
-	<rect x="650.70" y="1173.96" width="237.78" height="2135.70" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="990.36" y="2156.76" width="237.78" height="1152.90" style="fill:#99334D"/>
-	<rect x="990.36" y="2156.76" width="237.78" height="1152.90" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="1330.02" y="2366.10" width="237.78" height="943.56" style="fill:#99334D"/>
-	<rect x="1330.02" y="2366.10" width="237.78" height="943.56" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="1669.68" y="2201.94" width="237.78" height="1107.72" style="fill:#99334D"/>
-	<rect x="1669.68" y="2201.94" width="237.78" height="1107.72" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="2009.52" y="2309.40" width="237.78" height="1000.26" style="fill:#99334D"/>
-	<rect x="2009.52" y="2309.40" width="237.78" height="1000.26" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="2349.18" y="1994.04" width="237.78" height="1315.62" style="fill:#99334D"/>
-	<rect x="2349.18" y="1994.04" width="237.78" height="1315.62" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="2688.84" y="1740.24" width="237.78" height="1569.42" style="fill:#99334D"/>
-	<rect x="2688.84" y="1740.24" width="237.78" height="1569.42" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="3028.50" y="1401.30" width="237.78" height="1908.36" style="fill:#99334D"/>
-	<rect x="3028.50" y="1401.30" width="237.78" height="1908.36" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="3368.34" y="1242.00" width="237.78" height="2067.66" style="fill:#99334D"/>
-	<rect x="3368.34" y="1242.00" width="237.78" height="2067.66" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="3708.00" y="1067.04" width="237.78" height="2242.62" style="fill:#99334D"/>
-	<rect x="3708.00" y="1067.04" width="237.78" height="2242.62" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="4047.66" y="1177.92" width="237.78" height="2131.74" style="fill:#99334D"/>
-	<rect x="4047.66" y="1177.92" width="237.78" height="2131.74" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="4387.32" y="1163.52" width="237.78" height="2146.14" style="fill:#99334D"/>
-	<rect x="4387.32" y="1163.52" width="237.78" height="2146.14" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="4727.16" y="999.90" width="237.78" height="2309.76" style="fill:#99334D"/>
-	<rect x="4727.16" y="999.90" width="237.78" height="2309.76" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<rect x="5066.82" y="1155.06" width="237.78" height="2154.60" style="fill:#99334D"/>
-	<rect x="5066.82" y="1155.06" width="237.78" height="2154.60" style="fill:none;stroke:#800020;stroke-width:0.00"/>
-	<text x="769.50" y="1123.92" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
-	<text x="1109.16" y="2106.72" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">43</text>
-	<text x="1449.00" y="2316.06" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">35</text>
-	<text x="1788.66" y="2151.90" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">42</text>
-	<text x="2128.32" y="2259.36" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">38</text>
-	<text x="2467.98" y="1944.00" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">49</text>
-	<text x="2807.82" y="1690.20" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">59</text>
-	<text x="3147.48" y="1351.26" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">72</text>
-	<text x="3487.14" y="1191.96" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">78</text>
-	<text x="3826.80" y="1017.00" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">84</text>
-	<text x="4166.64" y="1127.88" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
-	<text x="4506.30" y="1113.48" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
-	<text x="4845.96" y="949.86" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">87</text>
-	<text x="5185.62" y="1105.02" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">81</text>
+	<rect x="650.70" y="642.78" width="4337.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4329.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="1364.22" width="221.58" height="1945.44" style="fill:#99334D"/>
+	<rect x="650.70" y="1364.22" width="221.58" height="1945.44" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="967.14" y="2259.54" width="221.76" height="1050.12" style="fill:#99334D"/>
+	<rect x="967.14" y="2259.54" width="221.76" height="1050.12" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1283.76" y="2450.16" width="221.58" height="859.50" style="fill:#99334D"/>
+	<rect x="1283.76" y="2450.16" width="221.58" height="859.50" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1600.38" y="2300.58" width="221.58" height="1009.08" style="fill:#99334D"/>
+	<rect x="1600.38" y="2300.58" width="221.58" height="1009.08" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1917.00" y="2398.50" width="221.58" height="911.16" style="fill:#99334D"/>
+	<rect x="1917.00" y="2398.50" width="221.58" height="911.16" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2233.62" y="2111.22" width="221.58" height="1198.44" style="fill:#99334D"/>
+	<rect x="2233.62" y="2111.22" width="221.58" height="1198.44" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2550.06" y="1880.10" width="221.58" height="1429.56" style="fill:#99334D"/>
+	<rect x="2550.06" y="1880.10" width="221.58" height="1429.56" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2866.68" y="1571.22" width="221.58" height="1738.44" style="fill:#99334D"/>
+	<rect x="2866.68" y="1571.22" width="221.58" height="1738.44" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3183.30" y="1426.32" width="221.58" height="1883.34" style="fill:#99334D"/>
+	<rect x="3183.30" y="1426.32" width="221.58" height="1883.34" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3499.92" y="1266.84" width="221.58" height="2042.82" style="fill:#99334D"/>
+	<rect x="3499.92" y="1266.84" width="221.58" height="2042.82" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3816.36" y="1367.82" width="221.76" height="1941.84" style="fill:#99334D"/>
+	<rect x="3816.36" y="1367.82" width="221.76" height="1941.84" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4132.98" y="1354.86" width="221.58" height="1954.80" style="fill:#99334D"/>
+	<rect x="4132.98" y="1354.86" width="221.58" height="1954.80" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4449.60" y="1205.82" width="221.58" height="2103.84" style="fill:#99334D"/>
+	<rect x="4449.60" y="1205.82" width="221.58" height="2103.84" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4766.22" y="1347.12" width="221.58" height="1962.54" style="fill:#99334D"/>
+	<rect x="4766.22" y="1347.12" width="221.58" height="1962.54" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<text x="761.40" y="1314.18" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
+	<text x="1078.02" y="2209.50" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">43</text>
+	<text x="1394.64" y="2400.12" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">35</text>
+	<text x="1711.26" y="2250.54" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">42</text>
+	<text x="2027.70" y="2348.46" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">38</text>
+	<text x="2344.32" y="2061.18" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">49</text>
+	<text x="2660.94" y="1830.06" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">59</text>
+	<text x="2977.56" y="1521.18" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">72</text>
+	<text x="3294.00" y="1376.28" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">78</text>
+	<text x="3610.62" y="1216.80" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">84</text>
+	<text x="3927.24" y="1317.78" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
+	<text x="4243.86" y="1304.82" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
+	<text x="4560.48" y="1155.78" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">87</text>
+	<text x="4876.92" y="1297.08" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">81</text>
 	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
 	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
-	<line x1="650.70" y1="2642.94" x2="595.62" y2="2642.94" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="568.08" y="2695.91" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">25</text>
-	<line x1="650.70" y1="1976.22" x2="595.62" y2="1976.22" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="568.08" y="2029.19" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">50</text>
-	<line x1="650.70" y1="1309.50" x2="595.62" y2="1309.50" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="568.08" y="1362.47" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">75</text>
-	<line x1="650.70" y1="642.78" x2="595.62" y2="642.78" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="568.08" y="695.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
-	<line x1="650.70" y1="3309.66" x2="5304.60" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<line x1="769.50" y1="3309.66" x2="769.50" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="769.50" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2012</text>
-	<line x1="1449.00" y1="3309.66" x2="1449.00" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="1449.00" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2014</text>
-	<line x1="2128.32" y1="3309.66" x2="2128.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="2128.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2016</text>
-	<line x1="2807.82" y1="3309.66" x2="2807.82" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="2807.82" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2018</text>
-	<line x1="3487.14" y1="3309.66" x2="3487.14" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="3487.14" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
-	<line x1="4166.64" y1="3309.66" x2="4166.64" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="4166.64" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
-	<line x1="4845.96" y1="3309.66" x2="4845.96" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="4845.96" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<line x1="650.70" y1="2702.34" x2="595.62" y2="2702.34" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2755.31" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">25</text>
+	<line x1="650.70" y1="2095.02" x2="595.62" y2="2095.02" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2147.99" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">50</text>
+	<line x1="650.70" y1="1487.70" x2="595.62" y2="1487.70" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1540.66" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">75</text>
+	<line x1="650.70" y1="880.38" x2="595.62" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
+	<line x1="650.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="761.40" y1="3309.66" x2="761.40" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="761.40" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2012</text>
+	<line x1="1394.64" y1="3309.66" x2="1394.64" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1394.64" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2014</text>
+	<line x1="2027.70" y1="3309.66" x2="2027.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2027.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2016</text>
+	<line x1="2660.94" y1="3309.66" x2="2660.94" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2660.94" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2018</text>
+	<line x1="3294.00" y1="3309.66" x2="3294.00" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3294.00" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="3927.24" y1="3309.66" x2="3927.24" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3927.24" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="4560.48" y1="3309.66" x2="4560.48" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4560.48" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
 	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Ministerio de Vivienda. No incluye vivienda protegida.</text>
 	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Miles de viviendas libres al año</text>
 	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Viviendas terminadas</text>

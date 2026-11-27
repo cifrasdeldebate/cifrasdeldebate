@@ -1,0 +1,35 @@
+---
+title: "Code"
+lang: en
+---
+
+```{r}
+lang <- "en"
+source("../R/helpers.R", encoding = "UTF-8")
+```
+
+<p class="intro">All the Stata code used to download the official data, check the figures and draw the charts on this website. Anyone can review it or run it again.</p>
+
+**How to use it**
+
+1. Copy each file into a `code` folder and set your folder in `master.do` (the `global root` line).
+2. Download by hand the Banco de España Survey of Household Finances table and save it as `graphs/bde/eff_data.xlsx`. All other data are downloaded automatically from the Eurostat and INE APIs, with no key.
+3. Run `master.do`.
+
+Figures from sources without an API (CGPJ, Ministry of Housing, Cadastre, Ministry of the Interior, Social Security, Tax Agency…) are not here: their source is shown next to each claim in [The figures](datos.html).
+
+<nav class="blocknav">
+<a href="#master">master</a>
+<a href="#style">style</a>
+<a href="#eurostat">eurostat</a>
+<a href="#ine">ine</a>
+<a href="#bde">bde</a>
+<a href="#verify">verify</a>
+<a href="#web">web</a>
+<a href="#web_en">web_en</a>
+</nav>
+
+```{r}
+#| output: asis
+cat(code_html())
+```

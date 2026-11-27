@@ -6,46 +6,46 @@
 	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
 	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
 	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
-	<rect x="562.32" y="642.78" width="4742.28" height="2666.88" style="fill:#FFFFFF"/>
-	<rect x="566.28" y="646.74" width="4734.36" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
-	<line x1="562.32" y1="2928.78" x2="5304.60" y2="2928.78" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<path d=" M562.14 2814.48 L603.90 2719.26 L645.48 2700.18 L687.06 2719.26 L728.64 2528.82 L770.22 2490.66 L811.80 2509.74 L853.38 2509.74 L894.96 2490.66 L936.54 2490.66 L978.30 2604.96 L1019.88 2700.18 L1061.46 2738.34 L1103.04 2719.26 L1144.62 2681.10 L1186.20 2643.12 L1227.78 2776.50 L1269.36 2852.64 L1310.94 2833.56 L1352.52 2871.72 L1394.28 2909.70 L1435.86 2909.70 L1477.44 2852.64 L1519.02 2776.50 L1560.60 2719.26 L1602.18 2795.40 L1643.76 2928.78 L1685.34 3062.16 L1726.92 3100.32 L1768.68 2986.02 L1810.26 3043.08 L1851.84 3024.00 L1893.42 3005.10 L1935.00 3081.24 L1976.58 3081.24 L2018.16 3024.00 L2059.74 2833.56 L2101.32 2928.78 L2142.90 2681.10 L2184.66 2509.74 L2226.24 2414.52 L2267.82 2414.52 L2309.40 2376.36 L2350.98 2300.22 L2392.56 2166.84 L2434.14 1900.26 L2475.72 1881.18 L2517.30 1690.56 L2559.06 1766.88 L2600.64 1481.04 L2642.22 1062.00 L2683.80 1347.66 L2725.38 1271.52 L2766.96 985.86 L2808.54 871.56 L2850.12 928.62 L2891.70 1233.54 L2933.28 1538.28 L2975.04 1633.50 L3016.62 1843.02 L3058.20 1804.86 L3099.78 1785.96 L3141.36 2300.22 L3182.94 2147.76 L3224.52 2319.30 L3266.10 2566.98 L3307.68 2490.66 L3349.44 2433.60 L3391.02 2262.06 L3432.60 2262.06 L3474.18 2319.30 L3515.76 2338.38 L3557.34 2281.14 L3598.92 2395.44 L3640.50 2319.30 L3682.08 2300.22 L3723.66 2242.98 L3765.42 2281.14 L3807.00 2395.44 L3848.58 2490.66 L3890.16 2643.12 L3931.74 2585.88 L3973.32 2471.58 L4014.90 2395.44 L4056.48 2376.36 L4098.06 2357.28 L4139.82 2490.66 L4181.40 2509.74 L4222.98 2547.90 L4264.56 2490.66 L4306.14 2414.52 L4347.72 2414.52 L4389.30 2357.28 L4430.88 2338.38 L4472.46 2357.28 L4514.04 2376.36 L4555.80 2490.66 L4597.38 2490.66 L4638.96 2281.14 L4680.54 2319.30 L4722.12 2319.30 L4763.70 2319.30 L4805.28 2242.98 L4846.86 2109.78 L4888.44 1995.48 L4930.20 1995.48 L4971.78 2147.76" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
-	<text x="5041.62" y="2200.73" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">4.1 %</text>
+	<rect x="562.32" y="642.78" width="4425.48" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="566.28" y="646.74" width="4417.56" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<line x1="562.32" y1="2962.62" x2="4987.80" y2="2962.62" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<path d=" M562.14 2858.58 L601.02 2771.82 L639.90 2754.54 L678.60 2771.82 L717.48 2598.30 L756.36 2563.74 L795.06 2581.02 L833.94 2581.02 L872.82 2563.74 L911.52 2563.74 L950.40 2667.78 L989.28 2754.54 L1027.98 2789.28 L1066.86 2771.82 L1105.74 2737.26 L1144.44 2702.52 L1183.32 2824.02 L1222.20 2893.32 L1260.90 2876.04 L1299.78 2910.78 L1338.66 2945.34 L1377.36 2945.34 L1416.24 2893.32 L1455.12 2824.02 L1493.82 2771.82 L1532.70 2841.30 L1571.58 2962.80 L1610.28 3084.30 L1649.16 3118.86 L1688.04 3014.82 L1726.74 3066.84 L1765.62 3049.56 L1804.50 3032.10 L1843.20 3101.58 L1882.08 3101.58 L1920.96 3049.56 L1959.66 2876.04 L1998.54 2962.80 L2037.42 2737.26 L2076.12 2581.02 L2115.00 2494.26 L2153.88 2494.26 L2192.58 2459.52 L2231.46 2390.22 L2270.34 2268.72 L2309.04 2025.72 L2347.92 2008.44 L2386.80 1834.92 L2425.50 1904.22 L2464.38 1643.94 L2503.26 1262.34 L2541.96 1522.62 L2580.84 1453.14 L2619.72 1192.86 L2658.42 1088.82 L2697.30 1140.84 L2736.18 1418.40 L2774.88 1696.14 L2813.76 1782.90 L2852.64 1973.70 L2891.34 1938.96 L2930.22 1921.68 L2969.10 2390.22 L3007.80 2251.26 L3046.68 2407.50 L3085.56 2633.04 L3124.26 2563.74 L3163.14 2511.54 L3202.02 2355.48 L3240.72 2355.48 L3279.60 2407.50 L3318.48 2424.78 L3357.18 2372.76 L3396.06 2476.98 L3434.94 2407.50 L3473.64 2390.22 L3512.52 2338.02 L3551.40 2372.76 L3590.10 2476.98 L3628.98 2563.74 L3667.86 2702.52 L3706.56 2650.50 L3745.44 2546.28 L3784.32 2476.98 L3823.02 2459.52 L3861.90 2442.24 L3900.78 2563.74 L3939.48 2581.02 L3978.36 2615.76 L4017.24 2563.74 L4055.94 2494.26 L4094.82 2494.26 L4133.70 2442.24 L4172.40 2424.78 L4211.28 2442.24 L4250.16 2459.52 L4288.86 2563.74 L4327.74 2563.74 L4366.62 2372.76 L4405.32 2407.50 L4444.20 2407.50 L4483.08 2407.50 L4521.78 2338.02 L4560.66 2216.70 L4599.54 2112.48 L4638.24 2112.48 L4677.12 2251.26" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<text x="4747.14" y="2304.23" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">4.1 %</text>
 	<line x1="562.32" y1="3309.66" x2="507.24" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
 	<text x="479.88" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">-2</text>
-	<line x1="562.32" y1="2928.78" x2="507.24" y2="2928.78" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="2981.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
-	<line x1="562.32" y1="2547.72" x2="507.24" y2="2547.72" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="2600.69" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">2</text>
-	<line x1="562.32" y1="2166.84" x2="507.24" y2="2166.84" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="2219.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">4</text>
-	<line x1="562.32" y1="1785.78" x2="507.24" y2="1785.78" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="1838.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">6</text>
-	<line x1="562.32" y1="1404.72" x2="507.24" y2="1404.72" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="1457.68" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">8</text>
-	<line x1="562.32" y1="1023.84" x2="507.24" y2="1023.84" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="1076.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">10</text>
-	<line x1="562.32" y1="642.78" x2="507.24" y2="642.78" style="stroke:#000000;stroke-width:7.92"/>
-	<text x="479.88" y="695.75" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">12</text>
-	<line x1="562.32" y1="3309.66" x2="5304.60" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="562.32" y1="2962.62" x2="507.24" y2="2962.62" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="3015.59" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="562.32" y1="2615.58" x2="507.24" y2="2615.58" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2668.55" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">2</text>
+	<line x1="562.32" y1="2268.54" x2="507.24" y2="2268.54" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2321.51" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">4</text>
+	<line x1="562.32" y1="1921.50" x2="507.24" y2="1921.50" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1974.47" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">6</text>
+	<line x1="562.32" y1="1574.46" x2="507.24" y2="1574.46" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1627.43" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">8</text>
+	<line x1="562.32" y1="1227.42" x2="507.24" y2="1227.42" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1280.39" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">10</text>
+	<line x1="562.32" y1="880.38" x2="507.24" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">12</text>
+	<line x1="562.32" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
 	<line x1="562.32" y1="3309.66" x2="562.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
 	<text x="562.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2018</text>
-	<line x1="1061.46" y1="3309.66" x2="1061.46" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="1061.46" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
-	<line x1="1560.60" y1="3309.66" x2="1560.60" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="1560.60" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
-	<line x1="2059.92" y1="3309.66" x2="2059.92" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="2059.92" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
-	<line x1="2559.06" y1="3309.66" x2="2559.06" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="2559.06" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
-	<line x1="3058.20" y1="3309.66" x2="3058.20" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="3058.20" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
-	<line x1="3557.52" y1="3309.66" x2="3557.52" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="3557.52" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
-	<line x1="4056.66" y1="3309.66" x2="4056.66" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="4056.66" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
-	<line x1="4555.80" y1="3309.66" x2="4555.80" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
-	<text x="4555.80" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2026</text>
+	<line x1="1028.16" y1="3309.66" x2="1028.16" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1028.16" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
+	<line x1="1494.00" y1="3309.66" x2="1494.00" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1494.00" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="1959.84" y1="3309.66" x2="1959.84" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1959.84" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
+	<line x1="2425.68" y1="3309.66" x2="2425.68" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2425.68" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="2891.52" y1="3309.66" x2="2891.52" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2891.52" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
+	<line x1="3357.36" y1="3309.66" x2="3357.36" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3357.36" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<line x1="3823.20" y1="3309.66" x2="3823.20" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3823.20" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
+	<line x1="4289.04" y1="3309.66" x2="4289.04" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4289.04" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2026</text>
 	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: INE, Índice de Precios de Consumo.</text>
 	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">IPC, variación anual en %</text>
 	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Inflación</text>

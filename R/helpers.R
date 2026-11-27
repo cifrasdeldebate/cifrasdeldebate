@@ -211,6 +211,9 @@ block_html <- function(d, b) {
 
   for (name in block_graphs[[b]]) {
     file <- paste0(root, file.path("graficos", b, paste0(name, ".svg")))
+    # English pages use the English graphs from web_en.do when they exist
+    file_en <- paste0(root, file.path("graficos_en", b, paste0(name, ".svg")))
+    if (lang == "en" && file.exists(file_en)) file <- file_en
     if (!file.exists(file)) next
     hits <- shown & grepl(paste0("(^|/)", name, "($|;)"), gsub(" ", "", x$grafico))
     used <- used | hits
@@ -297,4 +300,106 @@ insults_html <- function(q) {
     lists <- paste0(lists, '<h3 id="', anchor, '">', cand$name, ' (', cand$party, ')</h3>', items)
   }
   paste0('<div class="cards">', cards, '</div>', lists)
+}
+
+
+# ---------------------------------------------------------------------
+# Contributions (Aportaciones)
+# ---------------------------------------------------------------------
+
+# Link of the Google Form ("Enviar" > "<>" > the address inside src="...").
+# Leave it empty until the form exists.
+form_url <- "https://docs.google.com/forms/d/e/1FAIpQLSc3VGim-h2YN3pFu7vG1RqF3Sbrb-BwPO28DfENeETD1L5SfQ/viewform?embedded=true"
+
+tx$es$contrib <- list(
+  said = " dijo ", minute = " (min. ", source_does = ") y ", confirms = "lo confirma",
+  refutes = "lo desmiente", none = "Todavía no hay aportaciones publicadas.",
+  form_soon = "El formulario estará disponible muy pronto.",
+  form_open = "Abrir el formulario en otra pestaña"
+)
+tx$en$contrib <- list(
+  said = " said ", minute = " (min. ", source_does = ") and ", confirms = "confirms it",
+  refutes = "refutes it", none = "No contributions have been published yet.",
+  form_soon = "The form will be available very soon.",
+  form_open = "Open the form in a new tab"
+)
+
+# The form, embedded in the page
+form_html <- function() {
+  k <- tx[[lang]]$contrib
+  if (form_url == "") return(paste0('<p class="intro">', k$form_soon, '</p>'))
+  paste0('<iframe class="form" src="', form_url, '" loading="lazy">', k$form_soon, '</iframe>',
+         '<p class="more"><a href="', form_url, '" target="_blank">', k$form_open, ' →</a></p>')
+}
+
+# Contributions approved by hand: sheet "aportaciones" of the verdict table
+contrib_html <- function(path = claims_xls) {
+  k <- tx[[lang]]$contrib
+  if (!("aportaciones" %in% excel_sheets(path))) return(paste0('<p>', k$none, '</p>'))
+  a <- as.data.frame(read_excel(path, sheet = "aportaciones"))
+  a <- a[!is.na(a$nombre) & a$nombre != "", ]
+  if (nrow(a) == 0) return(paste0('<p>', k$none, '</p>'))
+  a$afirmacion <- pick_lang(a, "afirmacion")
+  a$resultado  <- pick_lang(a, "resultado")
+  a$resultado[is.na(a$resultado)] <- ""
+  quote <- if (lang == "en") c("“", "”") else c("«", "»")
+  out <- ""
+  for (i in seq_len(nrow(a))) {
+    verb <- if (tolower(a$sentido[i]) == "confirma") k$confirms else k$refutes
+    cls  <- if (tolower(a$sentido[i]) == "confirma") "v-true" else "v-false"
+    res  <- if (a$resultado[i] == "") "" else paste0('<div class="note">', a$resultado[i], '</div>')
+    out <- paste0(out,
+      '<div class="claim">',
+      '<div class="who"><b>', a$nombre[i], '</b> · ', format(as.Date(a$fecha[i]), "%d/%m/%Y"), '</div>',
+      '<div class="said"><b>', a$candidato[i], '</b>', k$said, quote[1], a$afirmacion[i], quote[2],
+      k$minute, a$minuto[i], k$source_does,
+      '<a href="', a$enlace[i], '" target="_blank">', a$fuente[i], '</a> ',
+      '<span class="vbadge ', cls, '">', verb, '</span></div>',
+      res, '</div>')
+  }
+  out
+}
+
+
+# ---------------------------------------------------------------------
+# Code page: the Stata do-files, as text
+# ---------------------------------------------------------------------
+
+code_files <- data.frame(
+  file = c("master.do", "style.do", "eurostat.do", "ine.do", "bde.do",
+           "verify.do", "web.do", "web_en.do"),
+  es = c("Ejecuta todo en orden. Es el único archivo en el que hay que cambiar la carpeta.",
+         "Colores, tamaños de texto y el programa que exporta cada gráfico.",
+         "Descarga de Eurostat (API) los precios, el gasto público, la presión fiscal y los ingresos.",
+         "Descarga del INE (API) el precio de la vivienda, el IPC y la EPA.",
+         "Lee la Encuesta Financiera de las Familias del Banco de España (sin API: descarga manual).",
+         "Imprime las cifras oficiales en las que se apoya cada veredicto.",
+         "Los 18 gráficos de la web, en español.",
+         "Los mismos 18 gráficos, en inglés."),
+  en = c("Runs everything in order. The folder is the only thing to change.",
+         "Colours, text sizes and the program that exports each graph.",
+         "Downloads from Eurostat (API) prices, public spending, tax burden and revenue.",
+         "Downloads from INE (API) house prices, the CPI and the Labour Force Survey.",
+         "Reads the Banco de España Survey of Household Finances (no API: downloaded by hand).",
+         "Prints the official figures behind each verdict.",
+         "The 18 website graphs, in Spanish.",
+         "The same 18 graphs, in English.")
+)
+
+# Show each do-file as highlighted text. Any real folder is replaced by
+# a generic one before showing it.
+code_html <- function(dir = paste0(root, "codigo")) {
+  out <- ""
+  for (i in seq_len(nrow(code_files))) {
+    f <- file.path(dir, code_files$file[i])
+    if (!file.exists(f)) next
+    txt <- readLines(f, encoding = "UTF-8", warn = FALSE)
+    txt <- gsub("/Users/[^\"]*", "/ruta/a/tu/carpeta", txt)
+    id <- sub("\\.do$", "", code_files$file[i])
+    out <- paste0(out,
+      '\n\n## ', code_files$file[i], ' {#', id, '}\n\n',
+      '<p class="intro">', code_files[[lang]][i], '</p>\n\n',
+      '```stata\n', paste(txt, collapse = "\n"), '\n```\n')
+  }
+  out
 }

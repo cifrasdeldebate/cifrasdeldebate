@@ -17,8 +17,6 @@ d <- read_claims()
 <a href="#fiscalidad">Taxes and inequality</a>
 </nav>
 
-<p class="intro">Charts are in Spanish. Each claim below its chart is translated.</p>
-
 ## Immigration {#inmigracion}
 
 ```{r}

@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - graficos/**
+    - graficos_en/**
     - logos/**
     - documentos/**
 
@@ -21,6 +22,10 @@ website:
         text: Metodología
       - href: documentos/transcripcion_debate.pdf
         text: Transcripción
+      - href: aportaciones.qmd
+        text: Aportaciones
+      - href: codigo.qmd
+        text: Código
   page-footer:
     center: "[Vídeo del debate](https://www.youtube.com/watch?v=zciNSh50M18&t=7769s) · [Transcripción (PDF)](documentos/transcripcion_debate.pdf) · Datos: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, MIVAU, Catastro, Interior, Imserso, Igualdad, Educación, CIS e Incasòl."
 

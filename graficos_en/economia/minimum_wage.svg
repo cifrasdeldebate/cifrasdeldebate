@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="783.00" y="642.78" width="4204.80" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="786.96" y="646.74" width="4196.88" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="783.00" y="2032.56" width="338.40" height="1277.10" style="fill:#99334D"/>
+	<rect x="783.00" y="2032.56" width="338.40" height="1277.10" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1266.30" y="1747.98" width="338.40" height="1561.68" style="fill:#99334D"/>
+	<rect x="1266.30" y="1747.98" width="338.40" height="1561.68" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1749.60" y="1661.22" width="338.40" height="1648.44" style="fill:#99334D"/>
+	<rect x="1749.60" y="1661.22" width="338.40" height="1648.44" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2232.90" y="1661.22" width="338.40" height="1648.44" style="fill:#99334D"/>
+	<rect x="2232.90" y="1661.22" width="338.40" height="1648.44" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2716.20" y="1574.46" width="338.40" height="1735.20" style="fill:#99334D"/>
+	<rect x="2716.20" y="1574.46" width="338.40" height="1735.20" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3199.50" y="1435.68" width="338.40" height="1873.98" style="fill:#99334D"/>
+	<rect x="3199.50" y="1435.68" width="338.40" height="1873.98" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3682.80" y="1342.08" width="338.40" height="1967.58" style="fill:#99334D"/>
+	<rect x="3682.80" y="1342.08" width="338.40" height="1967.58" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4166.10" y="1255.32" width="338.40" height="2054.34" style="fill:#99334D"/>
+	<rect x="4166.10" y="1255.32" width="338.40" height="2054.34" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4649.40" y="1191.06" width="338.40" height="2118.60" style="fill:#99334D"/>
+	<rect x="4649.40" y="1191.06" width="338.40" height="2118.60" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<text x="952.20" y="1982.52" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">736</text>
+	<text x="1435.50" y="1697.94" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">900</text>
+	<text x="1918.80" y="1611.18" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">950</text>
+	<text x="2402.10" y="1611.18" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">950</text>
+	<text x="2885.40" y="1524.42" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">1,000</text>
+	<text x="3368.70" y="1385.64" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">1,080</text>
+	<text x="3852.00" y="1292.04" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">1,134</text>
+	<text x="4335.30" y="1205.28" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">1,184</text>
+	<text x="4818.60" y="1141.02" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">1,221</text>
+	<line x1="783.00" y1="3309.66" x2="728.10" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="700.56" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="783.00" y1="2615.58" x2="728.10" y2="2615.58" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="700.56" y="2668.55" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">400</text>
+	<line x1="783.00" y1="1921.50" x2="728.10" y2="1921.50" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="700.56" y="1974.47" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">800</text>
+	<line x1="783.00" y1="1227.42" x2="728.10" y2="1227.42" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="700.56" y="1280.39" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">1,200</text>
+	<line x1="783.00" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="952.20" y1="3309.66" x2="952.20" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="952.20" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2018</text>
+	<line x1="1435.50" y1="3309.66" x2="1435.50" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1435.50" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
+	<line x1="1918.80" y1="3309.66" x2="1918.80" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1918.80" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="2402.10" y1="3309.66" x2="2402.10" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2402.10" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
+	<line x1="2885.40" y1="3309.66" x2="2885.40" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2885.40" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="3368.70" y1="3309.66" x2="3368.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3368.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
+	<line x1="3852.00" y1="3309.66" x2="3852.00" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3852.00" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<line x1="4335.30" y1="3309.66" x2="4335.30" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4335.30" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
+	<line x1="4818.60" y1="3309.66" x2="4818.60" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4818.60" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2026</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Source: Eurostat (earn_mw_cur). 2018-2026: +66%.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Euros per month, over 14 payments</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Minimum wage</text>
+</svg>

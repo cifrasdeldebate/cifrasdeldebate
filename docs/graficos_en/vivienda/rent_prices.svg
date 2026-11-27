@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4337.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4329.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<line x1="650.70" y1="3107.34" x2="4987.80" y2="3107.34" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<path d=" M650.52 3107.34 L695.70 3102.30 L740.88 3097.98 L786.06 3092.94 L831.24 3086.28 L876.42 3079.26 L921.60 3075.30 L966.78 3068.46 L1011.96 3062.52 L1057.14 3057.84 L1102.32 3052.80 L1147.50 3048.48 L1192.68 3043.44 L1237.86 3038.04 L1283.04 3034.44 L1328.22 3030.30 L1373.40 3025.62 L1418.58 3021.30 L1463.76 3016.26 L1508.94 3011.22 L1554.12 3006.18 L1599.30 3003.12 L1644.48 3002.22 L1689.66 3000.78 L1734.84 2996.82 L1780.02 2991.42 L1825.20 2988.72 L1870.38 2986.20 L1915.56 2985.48 L1960.74 2982.78 L2005.92 2981.52 L2051.10 2979.00 L2096.28 2976.66 L2141.46 2975.40 L2186.64 2974.32 L2231.82 2973.42 L2277.00 2971.08 L2322.18 2969.10 L2367.36 2968.02 L2412.54 2966.04 L2457.72 2964.42 L2502.90 2961.72 L2548.08 2959.02 L2593.26 2952.36 L2638.44 2945.34 L2683.62 2935.80 L2728.80 2927.88 L2773.98 2921.22 L2819.16 2914.38 L2864.34 2908.08 L2909.52 2903.76 L2954.70 2899.08 L2999.88 2892.06 L3045.06 2885.94 L3090.24 2878.02 L3135.42 2867.94 L3180.60 2860.20 L3225.78 2849.04 L3270.96 2841.48 L3316.14 2832.66 L3361.32 2826.72 L3406.50 2819.34 L3451.68 2817.00 L3496.86 2811.24 L3542.04 2804.58 L3587.22 2796.84 L3632.40 2791.26 L3677.58 2783.16 L3722.76 2772.36 L3767.94 2761.38 L3813.12 2749.68 L3858.30 2738.88 L3903.48 2731.86 L3948.66 2725.92 L3993.84 2719.44 L4039.02 2712.42 L4084.20 2702.70 L4129.38 2693.34 L4174.56 2687.40 L4219.74 2678.58 L4264.92 2667.96 L4310.10 2656.26 L4355.28 2643.48 L4400.46 2634.84 L4445.64 2624.04 L4490.82 2618.28 L4536.00 2612.34 L4581.18 2603.34 L4626.36 2594.52 L4671.54 2585.88 L4716.72 2577.78" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<circle cx="4716.72" cy="2577.78" r="36.18" style="fill:#800020"/>
+	<circle cx="4716.72" cy="2577.78" r="30.24" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<text x="4766.76" y="2712.33" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">Data: +13%</text>
+	<polygon points="4653.78,1082.88 4716.72,1019.94 4779.66,1082.88 4716.72,1145.82" style="fill:#000000"/>
+	<polygon points="4662.18,1082.88 4716.72,1028.34 4771.26,1082.88 4716.72,1137.42" style="fill:none;stroke:#000000;stroke-width:11.88"/>
+	<text x="4631.94" y="1033.92" style="font-family:'Helvetica';font-size:151.20px;fill:#000000" text-anchor="end">Abascal: +50%</text>
+	<polygon points="4653.78,1285.38 4716.72,1222.44 4779.66,1285.38 4716.72,1348.32" style="fill:#000000"/>
+	<polygon points="4662.18,1285.38 4716.72,1230.84 4771.26,1285.38 4716.72,1339.92" style="fill:none;stroke:#000000;stroke-width:11.88"/>
+	<text x="4631.94" y="1440.09" style="font-family:'Helvetica';font-size:151.20px;fill:#000000" text-anchor="end">Feijóo: +45%</text>
+	<line x1="650.70" y1="3107.34" x2="595.62" y2="3107.34" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3160.31" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
+	<line x1="650.70" y1="2702.34" x2="595.62" y2="2702.34" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2755.31" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">110</text>
+	<line x1="650.70" y1="2297.52" x2="595.62" y2="2297.52" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2350.49" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">120</text>
+	<line x1="650.70" y1="1892.70" x2="595.62" y2="1892.70" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1945.66" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">130</text>
+	<line x1="650.70" y1="1487.70" x2="595.62" y2="1487.70" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1540.66" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">140</text>
+	<line x1="650.70" y1="1082.88" x2="595.62" y2="1082.88" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1135.85" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">150</text>
+	<line x1="650.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="966.96" y1="3309.66" x2="966.96" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="966.96" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
+	<line x1="1509.12" y1="3309.66" x2="1509.12" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1509.12" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="2051.10" y1="3309.66" x2="2051.10" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2051.10" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
+	<line x1="2593.26" y1="3309.66" x2="2593.26" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2593.26" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="3135.42" y1="3309.66" x2="3135.42" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3135.42" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
+	<line x1="3677.58" y1="3309.66" x2="3677.58" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3677.58" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<line x1="4219.74" y1="3309.66" x2="4219.74" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4219.74" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Source: Eurostat, harmonised CPI (actual rentals). Measures existing rents.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Index, June 2018 = 100</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Rents</text>
+</svg>
