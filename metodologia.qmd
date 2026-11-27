@@ -8,11 +8,13 @@ title: "Metodología"
 
 **Cómo se clasifica cada afirmación.**
 
-- **Verdad:** la cifra coincide con el dato oficial, con un margen razonable de redondeo.
-- **Verdad a medias:** el orden de magnitud es correcto, pero la cifra se refiere a otra cosa, a otro periodo o a otra fuente.
-- **Falso:** la cifra no se corresponde con el dato oficial.
+- **Verdad:** la cifra está a menos de un 10 % del dato oficial, o dentro del rango que da la estadística.
+- **Verdad a medias:** la dirección es correcta, pero la cifra se desvía más de un 10 % o se refiere a otra cosa, a otro periodo o a otra fuente.
+- **Falso:** la desviación es grande o la cifra contradice el dato oficial.
+
+La misma regla se aplica a los cuatro candidatos.
 - **No verificable:** no existe una estadística oficial con la que contrastarla.
 
-**Porcentajes.** La página principal muestra dos versiones. La primera usa como denominador todas las afirmaciones evaluadas. La segunda solo las verificables, sin las «no verificables». El tema más recurrente de cada candidato es el tema con más afirmaciones, sobre el total de sus afirmaciones con cifras.
+**Porcentajes.** La página principal muestra dos versiones. La primera usa como denominador todas las afirmaciones evaluadas. La segunda solo las verificables, sin las «no verificables». El tema en el que cada candidato dio más cifras se calcula sobre sus afirmaciones con cifras, no sobre el total de sus intervenciones.
 
-**Gráficos.** Todos los gráficos se han elaborado a partir de las series originales. Las barras grises verticales marcan las recesiones de la zona euro según el CEPR.
+**Gráficos.** Todos los gráficos se han elaborado a partir de las series originales. Solo cuando una afirmación es falsa, el gráfico marca con un rombo negro la cifra que dio el candidato.

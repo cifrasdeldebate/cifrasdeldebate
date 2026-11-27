@@ -150,3 +150,8 @@ h3 { margin-top: 2.5rem; font-size: 1.3rem; }
 .graph img { margin: 0 auto; }
 .claim { margin-left: 0; }
 .graph { max-width: 100%; }
+
+/* simplified data page */
+.intro { font-size: 1.05rem; color: var(--muted); margin: 0.5rem 0 1.5rem; }
+details.fold { margin: 1.5rem 0 2rem; }
+details.fold summary { cursor: pointer; color: var(--garnet); font-weight: 600; }

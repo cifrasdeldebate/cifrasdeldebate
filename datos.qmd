@@ -17,20 +17,12 @@ d <- read_claims()
 
 ## Inmigración {#inmigracion}
 
-La inmigración ocupó el último bloque del debate, aunque Abascal ya la había sacado al hablar de vivienda y de servicios públicos. La mayoría de las cifras se refieren a cuántas personas han llegado a España en los últimos años. Aquí conviene separar dos cosas. Las **inmigraciones** que publica el INE cuentan entradas, no personas distintas ni saldo neto. Por eso pueden sumar millones en pocos años aunque la población crezca bastante menos. Las **llegadas irregulares** que publica Interior son otra estadística y no incluyen las entradas masivas que Interior trata aparte, como la de Ceuta del 30 y 31 de julio.
-
-También se habló de lo que aportan los extranjeros a la economía y de su relación con la delincuencia. Para la primera cuestión, el dato oficial más próximo es una estimación del Banco de España. Para la segunda, la Estadística de Condenados del INE.
-
 ```{r}
 #| output: asis
 cat(block_html(d, "inmigracion"))
 ```
 
 ## Vivienda {#vivienda}
-
-La vivienda fue el bloque con más cifras: veinticinco afirmaciones, de los cuatro candidatos. Las subidas de precios que se citaron dependen mucho de la fecha de partida y de qué se mida. El **precio de compra** lo mide el Índice de Precios de Vivienda del INE. El **alquiler** puede medirse con el componente de alquiler del IPC, que recoge todos los contratos en vigor, o con los nuevos contratos, como hace el registro de fianzas en Cataluña.
-
-Otras afirmaciones (anuncios en portales, personas que no encuentran casa, viviendas que «faltan») no tienen una estadística oficial detrás, y así se indica.
 
 ```{r}
 #| output: asis
@@ -39,8 +31,6 @@ cat(block_html(d, "vivienda"))
 
 ## Economía y empleo {#economia}
 
-El bloque económico enfrentó dos lecturas de los mismos años: crecimiento y empleo récord, o precios y salarios que no alcanzan. Las dos se pueden contrastar con series oficiales. El crecimiento del PIB y del empleo, con la contabilidad nacional que publica Eurostat. Los precios, con el IPC y el IPC armonizado. La renta de los hogares, con la renta disponible real per cápita. Cuando una cifra compara a España con otros países, usamos siempre Eurostat, para que la medición sea la misma en todos ellos.
-
 ```{r}
 #| output: asis
 cat(block_html(d, "economia"))
@@ -48,16 +38,12 @@ cat(block_html(d, "economia"))
 
 ## Servicios públicos y pensiones {#servicios}
 
-En este bloque las cifras hablan de cuánto se gasta y de cómo funcionan los servicios: listas de espera, becas, dependencia y pensiones. El gasto por funciones procede de las cuentas públicas que España envía a Eurostat. Así se puede comparar entre años sin depender de los presupuestos de cada gobierno. Las listas de espera y las becas proceden de las estadísticas de cada ministerio.
-
 ```{r}
 #| output: asis
 cat(block_html(d, "servicios"))
 ```
 
 ## Fiscalidad y desigualdad {#fiscalidad}
-
-Impuestos y reparto de la riqueza aparecieron a lo largo de todo el debate. La presión fiscal se mide como ingresos tributarios y cotizaciones sobre el PIB. La concentración de la riqueza procede de la Encuesta Financiera de las Familias del Banco de España y de las cuentas distributivas del BCE. La clase social con la que se identifican los españoles sale del barómetro del CIS.
 
 ```{r}
 #| output: asis
