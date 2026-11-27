@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - graficos/**
+    - logos/**
+
+website:
+  title: "Cifras del debate"
+  description: "Las cifras del debate a cuatro del 26 de noviembre de 2026, contrastadas con estadísticas oficiales."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Resumen
+      - href: datos.qmd
+        text: Los datos
+      - href: metodologia.qmd
+        text: Metodología
+  page-footer:
+    center: "Datos: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, MIVAU, Catastro, Interior, Imserso, Igualdad, Educación, CIS e Incasòl."
+
+lang: es
+
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    page-layout: full
+    smooth-scroll: true
+
+execute:
+  echo: false
+  warning: false
+  message: false

@@ -1,0 +1,18 @@
+---
+title: "Metodología"
+---
+
+**Qué se ha revisado.** Todas las afirmaciones con una cifra concreta que hicieron Santiago Abascal (VOX), Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP) y Ada Colau (Frente Amplio) en el debate a cuatro del 26 de noviembre de 2026, agrupadas en cinco temas. Cada afirmación lleva el minuto del vídeo para que cualquiera pueda comprobarla.
+
+**Con qué se compara.** Solo con estadísticas oficiales: INE, Eurostat, Banco de España, BCE, OCDE, CGPJ, Catastro y los ministerios. Cuando la única fuente disponible es un estudio privado o un informe de una organización, se indica.
+
+**Cómo se clasifica cada afirmación.**
+
+- **Verdad:** la cifra coincide con el dato oficial, con un margen razonable de redondeo.
+- **Verdad a medias:** el orden de magnitud es correcto, pero la cifra se refiere a otra cosa, a otro periodo o a otra fuente.
+- **Falso:** la cifra no se corresponde con el dato oficial.
+- **No verificable:** no existe una estadística oficial con la que contrastarla.
+
+**Porcentajes.** La página principal muestra dos versiones. La primera usa como denominador todas las afirmaciones evaluadas. La segunda solo las verificables, sin las «no verificables». El tema más recurrente de cada candidato es el tema con más afirmaciones, sobre el total de sus afirmaciones con cifras.
+
+**Gráficos.** Todos los gráficos se han elaborado a partir de las series originales. Las barras grises verticales marcan las recesiones de la zona euro según el CEPR.

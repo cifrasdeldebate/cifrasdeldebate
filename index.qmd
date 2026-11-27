@@ -1,0 +1,47 @@
+---
+title: ""
+---
+
+```{r}
+source("R/helpers.R", encoding = "UTF-8")
+d <- read_claims()
+```
+
+::: {.hero}
+<p class="kicker">Debate a cuatro · 26 de noviembre de 2026</p>
+
+# ¿Cuánto de lo que dijeron era cierto?
+
+<p class="lead">Hemos contrastado con estadísticas oficiales las cifras que dieron los cuatro candidatos en el último debate antes de las elecciones del 29 de noviembre.</p>
+:::
+
+<div class="toggle">
+<button class="on" data-mode="all">Todas las afirmaciones</button>
+<button data-mode="ver">Solo las verificables</button>
+</div>
+
+```{r}
+#| output: asis
+cards <- ""
+for (k in seq_len(nrow(candidates))) cards <- paste0(cards, card_html(d, k))
+cat('<div class="cards">', cards, '</div>')
+```
+
+<div class="legend">
+<span class="dot v-true"></span>Verdad
+<span class="dot v-half"></span>Verdad a medias
+<span class="dot v-false"></span>Falso
+<span class="dot v-nv"></span>No verificable con estadística oficial
+</div>
+
+<p class="more"><a href="datos.html">Ver todas las cifras, tema a tema →</a></p>
+
+<script>
+document.querySelectorAll('.toggle button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.toggle button').forEach(function (x) { x.classList.remove('on'); });
+    b.classList.add('on');
+    document.body.dataset.mode = b.dataset.mode;
+  });
+});
+</script>
