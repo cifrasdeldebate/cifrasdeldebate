@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4337.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4329.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<path d=" M650.52 2992.86 L786.06 2945.52 L921.60 2829.42 L1057.14 2707.38 L1192.68 2644.20 L1328.22 2532.24 L1463.76 2437.92 L1599.30 2369.34 L1734.84 2227.14 L1870.38 2048.40 L2005.92 1864.44 L2141.46 1699.74 L2277.00 2043.36 L2412.54 2272.50 L2548.08 2205.90 L2683.62 2308.68 L2819.16 2345.76 L2954.70 2347.02 L3090.24 2290.14 L3225.78 2197.44 L3361.32 2141.28 L3496.86 2080.62 L3632.40 1958.58 L3767.94 1885.14 L3903.48 1994.40 L4039.02 1726.56 L4174.56 1721.16 L4310.10 1532.88 L4445.64 1402.92 L4581.18 1241.82" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<text x="4651.02" y="1294.60" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">726</text>
+	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">300</text>
+	<line x1="650.70" y1="2823.84" x2="595.62" y2="2823.84" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2876.81" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">400</text>
+	<line x1="650.70" y1="2338.02" x2="595.62" y2="2338.02" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2390.99" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">500</text>
+	<line x1="650.70" y1="1852.20" x2="595.62" y2="1852.20" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1905.16" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">600</text>
+	<line x1="650.70" y1="1366.38" x2="595.62" y2="1366.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1419.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">700</text>
+	<line x1="650.70" y1="880.38" x2="595.62" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">800</text>
+	<line x1="650.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="650.70" y1="3309.66" x2="650.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="650.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">1996</text>
+	<line x1="1192.86" y1="3309.66" x2="1192.86" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1192.86" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2000</text>
+	<line x1="1734.84" y1="3309.66" x2="1734.84" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1734.84" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2004</text>
+	<line x1="2277.00" y1="3309.66" x2="2277.00" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2277.00" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2008</text>
+	<line x1="2819.16" y1="3309.66" x2="2819.16" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2819.16" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2012</text>
+	<line x1="3361.32" y1="3309.66" x2="3361.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3361.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2016</text>
+	<line x1="3903.48" y1="3309.66" x2="3903.48" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3903.48" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="4445.64" y1="3309.66" x2="4445.64" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4445.64" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Eurostat (gov_10a_main), deflactado con el IPC armonizado.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Miles de millones de euros de 2025</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Ingresos públicos</text>
+</svg>

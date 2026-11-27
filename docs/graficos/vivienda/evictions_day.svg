@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4337.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4329.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="1073.52" width="239.04" height="2236.14" style="fill:#99334D"/>
+	<rect x="650.70" y="1073.52" width="239.04" height="2236.14" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="992.16" y="1043.28" width="239.04" height="2266.38" style="fill:#99334D"/>
+	<rect x="992.16" y="1043.28" width="239.04" height="2266.38" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1333.62" y="1068.66" width="239.04" height="2241.00" style="fill:#99334D"/>
+	<rect x="1333.62" y="1068.66" width="239.04" height="2241.00" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="1675.08" y="1218.06" width="239.22" height="2091.60" style="fill:#99334D"/>
+	<rect x="1675.08" y="1218.06" width="239.22" height="2091.60" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2016.72" y="1288.62" width="239.04" height="2021.04" style="fill:#99334D"/>
+	<rect x="2016.72" y="1288.62" width="239.04" height="2021.04" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2358.18" y="1323.72" width="239.04" height="1985.94" style="fill:#99334D"/>
+	<rect x="2358.18" y="1323.72" width="239.04" height="1985.94" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="2699.64" y="1512.00" width="239.04" height="1797.66" style="fill:#99334D"/>
+	<rect x="2699.64" y="1512.00" width="239.04" height="1797.66" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3041.28" y="2334.42" width="239.04" height="975.24" style="fill:#99334D"/>
+	<rect x="3041.28" y="2334.42" width="239.04" height="975.24" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3382.74" y="1933.56" width="239.04" height="1376.10" style="fill:#99334D"/>
+	<rect x="3382.74" y="1933.56" width="239.04" height="1376.10" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="3724.20" y="2036.70" width="239.04" height="1272.96" style="fill:#99334D"/>
+	<rect x="3724.20" y="2036.70" width="239.04" height="1272.96" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4065.66" y="2422.98" width="239.04" height="886.68" style="fill:#99334D"/>
+	<rect x="4065.66" y="2422.98" width="239.04" height="886.68" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4407.30" y="2424.24" width="239.04" height="885.42" style="fill:#99334D"/>
+	<rect x="4407.30" y="2424.24" width="239.04" height="885.42" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<rect x="4748.76" y="2493.54" width="239.04" height="816.12" style="fill:#99334D"/>
+	<rect x="4748.76" y="2493.54" width="239.04" height="816.12" style="fill:none;stroke:#800020;stroke-width:0.00"/>
+	<text x="770.22" y="1023.48" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">184</text>
+	<text x="1111.68" y="993.24" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">187</text>
+	<text x="1453.14" y="1018.62" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">184</text>
+	<text x="1794.60" y="1168.02" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">172</text>
+	<text x="2136.24" y="1238.58" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">166</text>
+	<text x="2477.70" y="1273.68" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">164</text>
+	<text x="2819.16" y="1461.96" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">148</text>
+	<text x="3160.80" y="2284.38" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">80</text>
+	<text x="3502.26" y="1883.52" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">113</text>
+	<text x="3843.72" y="1986.66" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">105</text>
+	<text x="4185.18" y="2372.94" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">73</text>
+	<text x="4526.82" y="2374.20" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">73</text>
+	<text x="4868.28" y="2443.50" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">67</text>
+	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="650.70" y1="2702.34" x2="595.62" y2="2702.34" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2755.31" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">50</text>
+	<line x1="650.70" y1="2095.02" x2="595.62" y2="2095.02" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2147.99" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
+	<line x1="650.70" y1="1487.70" x2="595.62" y2="1487.70" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1540.66" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">150</text>
+	<line x1="650.70" y1="880.38" x2="595.62" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">200</text>
+	<line x1="650.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="770.22" y1="3309.66" x2="770.22" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="770.22" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2013</text>
+	<line x1="1453.14" y1="3309.66" x2="1453.14" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1453.14" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2015</text>
+	<line x1="2136.24" y1="3309.66" x2="2136.24" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2136.24" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2017</text>
+	<line x1="2819.16" y1="3309.66" x2="2819.16" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2819.16" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2019</text>
+	<line x1="3502.26" y1="3309.66" x2="3502.26" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3502.26" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2021</text>
+	<line x1="4185.18" y1="3309.66" x2="4185.18" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4185.18" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2023</text>
+	<line x1="4868.28" y1="3309.66" x2="4868.28" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4868.28" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: CGPJ. Media entre julio de 2018 y junio de 2026: 94 al día.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Lanzamientos practicados al día, media de cada año</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Desahucios al día</text>
+</svg>

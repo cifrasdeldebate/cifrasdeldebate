@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="562.32" y="642.78" width="4425.48" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="566.28" y="646.74" width="4417.56" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<path d=" M562.14 1470.42 L688.68 1383.66 L815.04 1331.64 L941.58 1366.38 L1067.94 1279.62 L1194.48 1383.66 L1320.84 1539.90 L1447.38 1609.38 L1573.74 1609.38 L1700.28 1661.40 L1826.64 1626.66 L1953.00 1574.64 L2079.54 1557.18 L2205.90 1661.40 L2332.44 1713.42 L2458.80 1748.16 L2585.34 1678.68 L2711.70 1505.16 L2838.24 1401.12 L2964.60 1401.12 L3091.14 1435.86 L3217.50 1418.40 L3344.04 1401.12 L3470.40 1383.66 L3596.76 1418.40 L3723.30 1401.12 L3849.66 1366.38 L3976.20 1470.42 L4102.56 1591.92 L4229.10 1539.90 L4355.46 1453.14" stroke-linejoin="round" style="fill:none;stroke:#1F4E8C;stroke-width:31.68"/>
+	<path d=" M562.14 2910.78 L688.68 2962.80 L815.04 2806.56 L941.58 2667.78 L1067.94 2598.30 L1194.48 2615.76 L1320.84 2667.78 L1447.38 2598.30 L1573.74 2633.04 L1700.28 2459.52 L1826.64 2251.26 L1953.00 2129.94 L2079.54 2060.46 L2205.90 2806.56 L2332.44 3223.08 L2458.80 2945.34 L2585.34 2962.80 L2711.70 2754.54 L2838.24 2615.76 L2964.60 2529.00 L3091.14 2546.28 L3217.50 2598.30 L3344.04 2546.28 L3470.40 2407.50 L3596.76 2407.50 L3723.30 2043.18 L3849.66 1904.22 L3976.20 2025.72 L4102.56 2077.74 L4229.10 2060.46 L4355.46 1904.22" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<text x="4425.48" y="1506.10" style="font-family:'Helvetica';font-size:151.20px;fill:#1F4E8c">UE-27</text>
+	<text x="4425.48" y="1957.18" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">España</text>
+	<line x1="562.32" y1="3309.66" x2="507.24" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">30</text>
+	<line x1="562.32" y1="2962.62" x2="507.24" y2="2962.62" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="3015.59" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">32</text>
+	<line x1="562.32" y1="2615.58" x2="507.24" y2="2615.58" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2668.55" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">34</text>
+	<line x1="562.32" y1="2268.54" x2="507.24" y2="2268.54" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="2321.51" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">36</text>
+	<line x1="562.32" y1="1921.50" x2="507.24" y2="1921.50" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1974.47" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">38</text>
+	<line x1="562.32" y1="1574.46" x2="507.24" y2="1574.46" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1627.43" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">40</text>
+	<line x1="562.32" y1="1227.42" x2="507.24" y2="1227.42" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="1280.39" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">42</text>
+	<line x1="562.32" y1="880.38" x2="507.24" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="479.88" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">44</text>
+	<line x1="562.32" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="562.32" y1="3309.66" x2="562.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="562.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">1995</text>
+	<line x1="1194.48" y1="3309.66" x2="1194.48" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1194.48" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2000</text>
+	<line x1="1826.82" y1="3309.66" x2="1826.82" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1826.82" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2005</text>
+	<line x1="2458.98" y1="3309.66" x2="2458.98" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2458.98" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2010</text>
+	<line x1="3091.14" y1="3309.66" x2="3091.14" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3091.14" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2015</text>
+	<line x1="3723.30" y1="3309.66" x2="3723.30" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3723.30" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="4355.64" y1="3309.66" x2="4355.64" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4355.64" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2025</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Eurostat (gov_10a_taxag).</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Impuestos y cotizaciones, % del PIB</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Presión fiscal</text>
+</svg>

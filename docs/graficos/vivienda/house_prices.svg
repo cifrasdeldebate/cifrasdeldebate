@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4337.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4329.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<line x1="650.70" y1="2562.30" x2="4987.80" y2="2562.30" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<path d=" M650.52 2073.78 L878.76 2109.42 L1107.00 2264.76 L1335.42 2307.78 L1563.66 2464.20 L1791.90 2734.38 L2020.14 2914.20 L2248.38 2909.70 L2476.80 2855.34 L2705.04 2781.90 L2933.28 2679.84 L3161.52 2562.30 L3389.76 2467.80 L3618.00 2426.22 L3846.42 2352.24 L4074.66 2198.70 L4302.90 2110.32 L4531.14 1915.20 L4759.38 1596.24" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<circle cx="4759.56" cy="1596.24" r="36.18" style="fill:#800020"/>
+	<circle cx="4759.56" cy="1596.24" r="30.24" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<text x="4809.60" y="1730.79" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">Dato: +52 %</text>
+	<polygon points="4696.62,1142.10 4759.56,1079.16 4822.50,1142.10 4759.56,1205.04" style="fill:#000000"/>
+	<polygon points="4705.02,1142.10 4759.56,1087.56 4814.10,1142.10 4759.56,1196.64" style="fill:none;stroke:#000000;stroke-width:11.88"/>
+	<text x="4674.78" y="1093.14" style="font-family:'Helvetica';font-size:151.20px;fill:#000000" text-anchor="end">Feijóo: +76 %</text>
+	<polygon points="4696.62,1179.36 4759.56,1116.42 4822.50,1179.36 4759.56,1242.30" style="fill:#000000"/>
+	<polygon points="4705.02,1179.36 4759.56,1124.82 4814.10,1179.36 4759.56,1233.90" style="fill:none;stroke:#000000;stroke-width:11.88"/>
+	<text x="4674.78" y="1334.07" style="font-family:'Helvetica';font-size:151.20px;fill:#000000" text-anchor="end">Abascal: +74 %</text>
+	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">60</text>
+	<line x1="650.70" y1="2935.98" x2="595.62" y2="2935.98" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2988.95" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">80</text>
+	<line x1="650.70" y1="2562.30" x2="595.62" y2="2562.30" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2615.27" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
+	<line x1="650.70" y1="2188.44" x2="595.62" y2="2188.44" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2241.41" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">120</text>
+	<line x1="650.70" y1="1814.76" x2="595.62" y2="1814.76" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1867.73" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">140</text>
+	<line x1="650.70" y1="1441.08" x2="595.62" y2="1441.08" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1494.04" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">160</text>
+	<line x1="650.70" y1="1067.22" x2="595.62" y2="1067.22" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1120.18" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">180</text>
+	<line x1="650.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="878.94" y1="3309.66" x2="878.94" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="878.94" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2008</text>
+	<line x1="1335.42" y1="3309.66" x2="1335.42" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1335.42" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2010</text>
+	<line x1="1792.08" y1="3309.66" x2="1792.08" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1792.08" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2012</text>
+	<line x1="2248.56" y1="3309.66" x2="2248.56" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2248.56" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2014</text>
+	<line x1="2705.04" y1="3309.66" x2="2705.04" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2705.04" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2016</text>
+	<line x1="3161.70" y1="3309.66" x2="3161.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3161.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2018</text>
+	<line x1="3618.18" y1="3309.66" x2="3618.18" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3618.18" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="4074.66" y1="3309.66" x2="4074.66" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4074.66" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022</text>
+	<line x1="4531.32" y1="3309.66" x2="4531.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4531.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: INE, Índice de Precios de Vivienda (media anual). Último año cerrado: 2025.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Índice, 2018 = 100</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Precio de compra de la vivienda</text>
+</svg>

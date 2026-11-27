@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="659.34" y="642.78" width="4328.46" height="2721.96" style="fill:#FFFFFF"/>
+	<rect x="663.30" y="646.74" width="4320.54" height="2714.04" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<line x1="659.34" y1="2122.56" x2="4987.80" y2="2122.56" style="stroke:#808080;stroke-width:7.92"/>
+	<rect x="659.34" y="1874.16" width="397.80" height="248.40" style="fill:#D69D33"/>
+	<rect x="659.34" y="1874.16" width="397.80" height="248.40" style="fill:none;stroke:#CC8500;stroke-width:0.00"/>
+	<rect x="1829.16" y="2122.56" width="397.80" height="1117.98" style="fill:#D69D33"/>
+	<rect x="1829.16" y="2122.56" width="397.80" height="1117.98" style="fill:none;stroke:#CC8500;stroke-width:0.00"/>
+	<rect x="2998.98" y="1874.16" width="397.80" height="248.40" style="fill:#D69D33"/>
+	<rect x="2998.98" y="1874.16" width="397.80" height="248.40" style="fill:none;stroke:#CC8500;stroke-width:0.00"/>
+	<rect x="4168.98" y="1625.76" width="397.62" height="496.80" style="fill:#D69D33"/>
+	<rect x="4168.98" y="1625.76" width="397.62" height="496.80" style="fill:none;stroke:#CC8500;stroke-width:0.00"/>
+	<rect x="1080.54" y="1625.76" width="397.62" height="496.80" style="fill:#8864AE"/>
+	<rect x="1080.54" y="1625.76" width="397.62" height="496.80" style="fill:none;stroke:#6A3D9A;stroke-width:0.00"/>
+	<rect x="2250.36" y="2122.56" width="397.80" height="1117.98" style="fill:#8864AE"/>
+	<rect x="2250.36" y="2122.56" width="397.80" height="1117.98" style="fill:none;stroke:#6A3D9A;stroke-width:0.00"/>
+	<rect x="3420.18" y="1501.56" width="397.80" height="621.00" style="fill:#8864AE"/>
+	<rect x="3420.18" y="1501.56" width="397.80" height="621.00" style="fill:none;stroke:#6A3D9A;stroke-width:0.00"/>
+	<rect x="4590.00" y="1253.16" width="397.80" height="869.40" style="fill:#8864AE"/>
+	<rect x="4590.00" y="1253.16" width="397.80" height="869.40" style="fill:none;stroke:#6A3D9A;stroke-width:0.00"/>
+	<text x="858.24" y="1824.12" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">0.2</text>
+	<text x="2028.06" y="3190.50" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">-0.9</text>
+	<text x="3197.88" y="1824.12" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">0.2</text>
+	<text x="4367.70" y="1575.72" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">0.4</text>
+	<text x="1279.26" y="1575.72" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">0.4</text>
+	<text x="2449.26" y="3190.50" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">-0.9</text>
+	<text x="3619.08" y="1451.52" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">0.5</text>
+	<text x="4788.90" y="1203.12" style="font-family:'Helvetica';font-size:151.20px;fill:#404040" text-anchor="middle">0.7</text>
+	<line x1="659.34" y1="3364.74" x2="604.26" y2="3364.74" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="576.90" y="3417.71" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">-1,0</text>
+	<line x1="659.34" y1="2743.56" x2="604.26" y2="2743.56" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="576.90" y="2796.53" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">-0,5</text>
+	<line x1="659.34" y1="2122.56" x2="604.26" y2="2122.56" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="576.90" y="2175.53" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0,0</text>
+	<line x1="659.34" y1="1501.56" x2="604.26" y2="1501.56" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="576.90" y="1554.53" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0,5</text>
+	<line x1="659.34" y1="880.38" x2="604.26" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="576.90" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">1,0</text>
+	<line x1="659.34" y1="3364.74" x2="4987.80" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1068.84" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2006-2007</text>
+	<text x="2238.66" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2008-2013</text>
+	<text x="3408.48" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2014-2019</text>
+	<text x="4578.30" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2022-2024</text>
+	<rect x="2599.92" y="2840.94" width="2340.36" height="476.28" style="fill:#FFFFFF"/>
+	<rect x="2603.88" y="2844.90" width="2332.44" height="468.36" style="fill:none;stroke:#FFFFFF;stroke-opacity:0.00;stroke-width:7.92"/>
+	<rect x="2659.32" y="2907.18" width="514.80" height="137.52" style="fill:#D69D33"/>
+	<rect x="2659.32" y="2907.18" width="514.80" height="137.52" style="fill:none;stroke:#CC8500;stroke-width:0.00"/>
+	<rect x="2659.32" y="3113.46" width="514.80" height="137.52" style="fill:#8864AE"/>
+	<rect x="2659.32" y="3113.46" width="514.80" height="137.52" style="fill:none;stroke:#6A3D9A;stroke-width:0.00"/>
+	<text x="3256.56" y="3028.91" style="font-family:'Helvetica';font-size:151.20px;fill:#000000">Por nacionalidad</text>
+	<text x="3256.56" y="3235.19" style="font-family:'Helvetica';font-size:151.20px;fill:#000000">Por país de nacimiento</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Banco de España, Boletín Económico 2025/T2. En 2022-2024 el PIB per cápita creció un 2,9 % al año.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Puntos porcentuales del crecimiento medio anual</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Aportación de la población extranjera al PIB per cápita</text>
+</svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This is a Stata 19.5 generated SVG file (http://www.stata.com) -->
+
+<svg version="1.1" width="8.000in" height="5.500in" viewBox="0 0 5760 3960" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>Stata Graph - Graph</desc>
+	<rect x="0" y="0" width="5760" height="3960" style="fill:#FFFFFF;stroke:none"/>
+	<rect x="0.00" y="0.00" width="5760.00" height="3960.00" style="fill:#FFFFFF"/>
+	<rect x="3.96" y="3.96" width="5752.08" height="3952.08" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<rect x="650.70" y="642.78" width="4337.10" height="2666.88" style="fill:#FFFFFF"/>
+	<rect x="654.66" y="646.74" width="4329.18" height="2658.96" style="fill:none;stroke:#FFFFFF;stroke-width:7.92"/>
+	<path d=" M650.52 2817.18 L811.26 2786.76 L971.82 2743.38 L1132.38 2699.82 L1293.12 2644.20 L1453.68 2590.92 L1614.42 2533.14 L1774.98 2467.62 L1935.54 2381.40 L2096.28 2284.56 L2256.84 2270.88 L2417.58 2278.26 L2578.14 2297.16 L2738.88 2300.58 L2899.44 2298.60 L3060.00 2282.40 L3220.74 2260.26 L3381.30 2235.42 L3542.04 2187.54 L3702.60 2120.58 L3863.34 1973.70 L4023.90 1945.62 L4184.46 1907.46 L4345.20 1788.12 L4505.76 1691.46" stroke-linejoin="round" style="fill:none;stroke:#800020;stroke-width:31.68"/>
+	<circle cx="4505.94" cy="1691.28" r="36.18" style="fill:#800020"/>
+	<circle cx="4505.94" cy="1691.28" r="30.24" style="fill:none;stroke:#800020;stroke-width:11.88"/>
+	<text x="4555.98" y="1825.83" style="font-family:'Helvetica';font-size:151.20px;fill:#800020">Dato: +44 % desde 2018</text>
+	<polygon points="4443.00,1065.24 4505.94,1002.30 4568.88,1065.24 4505.94,1128.18" style="fill:#000000"/>
+	<polygon points="4451.40,1065.24 4505.94,1010.70 4560.48,1065.24 4505.94,1119.78" style="fill:none;stroke:#000000;stroke-width:11.88"/>
+	<text x="4421.16" y="1016.28" style="font-family:'Helvetica';font-size:151.20px;fill:#000000" text-anchor="end">Sánchez: «casi el doble»</text>
+	<line x1="650.70" y1="3309.66" x2="595.62" y2="3309.66" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3362.63" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">0</text>
+	<line x1="650.70" y1="2962.62" x2="595.62" y2="2962.62" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="3015.59" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">100</text>
+	<line x1="650.70" y1="2615.58" x2="595.62" y2="2615.58" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2668.55" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">200</text>
+	<line x1="650.70" y1="2268.54" x2="595.62" y2="2268.54" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="2321.51" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">300</text>
+	<line x1="650.70" y1="1921.50" x2="595.62" y2="1921.50" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1974.47" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">400</text>
+	<line x1="650.70" y1="1574.46" x2="595.62" y2="1574.46" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1627.43" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">500</text>
+	<line x1="650.70" y1="1227.42" x2="595.62" y2="1227.42" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="1280.39" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">600</text>
+	<line x1="650.70" y1="880.38" x2="595.62" y2="880.38" style="stroke:#000000;stroke-width:7.92"/>
+	<text x="568.08" y="933.35" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="end">700</text>
+	<line x1="650.70" y1="3309.66" x2="4987.80" y2="3309.66" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<line x1="650.70" y1="3309.66" x2="650.70" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="650.70" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2000</text>
+	<line x1="1293.12" y1="3309.66" x2="1293.12" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1293.12" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2004</text>
+	<line x1="1935.72" y1="3309.66" x2="1935.72" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="1935.72" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2008</text>
+	<line x1="2578.32" y1="3309.66" x2="2578.32" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="2578.32" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2012</text>
+	<line x1="3220.74" y1="3309.66" x2="3220.74" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3220.74" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2016</text>
+	<line x1="3863.34" y1="3309.66" x2="3863.34" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="3863.34" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2020</text>
+	<line x1="4505.94" y1="3309.66" x2="4505.94" y2="3364.74" style="stroke:#A0A0A0;stroke-width:7.92"/>
+	<text x="4505.94" y="3498.03" style="font-family:'Helvetica';font-size:151.20px;fill:#505050" text-anchor="middle">2024</text>
+	<text x="241.56" y="3685.36" style="font-family:'Helvetica';font-size:109.98px;fill:#808080">Fuente: Eurostat (gov_10a_exp). El rombo marca el doble del gasto de 2018.</text>
+	<text x="241.56" y="577.67" style="font-family:'Helvetica';font-size:137.52px;fill:#606060">Sanidad, educación y protección social, miles de millones de euros</text>
+	<text x="241.56" y="376.16" style="font-family:'Helvetica';font-size:192.42px;fill:#000000">Gasto público en el Estado del bienestar</text>
+</svg>
