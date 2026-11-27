@@ -20,11 +20,17 @@ body {
   line-height: 1.55;
 }
 
-main.content, #quarto-content main {
-  max-width: 1120px;
-  margin: 0 auto;
+/* one centred column on every page */
+#quarto-content, main.content, #quarto-document-content {
+  max-width: 1040px;
+  margin-left: auto !important;
+  margin-right: auto !important;
   padding: 0 1.5rem 4rem;
+  display: block;
 }
+#quarto-content > *, main.content > * { grid-column: auto !important; }
+#title-block-header { max-width: none; margin: 2rem 0 0; padding: 0; }
+#title-block-header h1 { font-size: 2.4rem; letter-spacing: -0.02em; }
 
 a { color: var(--garnet); }
 
@@ -59,13 +65,13 @@ body[data-mode="ver"] .mode-ver { display: block; }
 @media (max-width: 900px) { .cards { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .cards { grid-template-columns: 1fr; } }
 
-.card {
+.cand {
   border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem 1.2rem;
   text-align: center; display: flex; flex-direction: column; gap: 0.6rem;
 }
-.card .logo { height: 56px; max-width: 140px; object-fit: contain; margin: 0 auto; }
-.card .party { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.01em; }
-.card .name { color: var(--muted); font-size: 0.95rem; margin-top: -0.4rem; }
+.cand .logo { height: 56px; max-width: 140px; object-fit: contain; margin: 0 auto; }
+.cand .party { font-size: 1.35rem; white-space: nowrap; font-weight: 800; letter-spacing: -0.01em; }
+.cand .name { color: var(--muted); font-size: 0.95rem; margin-top: -0.4rem; }
 
 .bar { display: flex; height: 12px; border-radius: 999px; overflow: hidden; background: var(--pending); margin: 0.6rem 0 0.9rem; }
 .seg { display: block; height: 100%; }
@@ -76,7 +82,7 @@ body[data-mode="ver"] .mode-ver { display: block; }
 
 .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 0.4rem; }
 .stat { display: flex; flex-direction: column; }
-.stat .num { font-size: 1.8rem; font-weight: 800; line-height: 1; }
+.stat .num { font-size: 1.55rem; font-weight: 800; line-height: 1.1; white-space: nowrap; }
 .stat .lab { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
 .num.v-true { color: var(--true); }
 .num.v-half { color: var(--half); }
@@ -106,7 +112,7 @@ body[data-mode="ver"] .mode-ver { display: block; }
 .blocknav a:hover { border-color: var(--garnet); color: var(--garnet); }
 
 h2 { font-size: 1.9rem; margin-top: 3.5rem; padding-top: 1rem; border-top: 3px solid var(--garnet); }
-h2 + p, h2 ~ p { max-width: 760px; }
+
 
 .graph { margin: 2.5rem 0; }
 .graph img { width: 100%; max-width: 900px; display: block; }
@@ -122,12 +128,25 @@ h2 + p, h2 ~ p { max-width: 760px; }
 .claim .official span { font-weight: 700; }
 .claim .note { font-size: 0.8rem; color: var(--muted); font-style: italic; }
 
-.badge {
+.vbadge {
   display: inline-block; margin-left: 0.6rem; padding: 0.05rem 0.55rem; border-radius: 999px;
   font-size: 0.72rem; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.04em;
 }
-.badge.v-true { background: var(--true); }
-.badge.v-half { background: var(--half); }
-.badge.v-false { background: var(--false); }
-.badge.v-nv { background: var(--nv); }
-.badge.v-pending { background: var(--pending); color: var(--ink); }
+.vbadge.v-true { background: var(--true); }
+.vbadge.v-half { background: var(--half); }
+.vbadge.v-false { background: var(--false); }
+.vbadge.v-nv { background: var(--nv); }
+.vbadge.v-pending { background: var(--pending); color: var(--ink); }
+
+/* keep the bootstrap navbar light and the page centred */
+.navbar { background-color: #fff !important; }
+.navbar-brand, .navbar-title { color: var(--ink) !important; font-weight: 800; }
+
+/* disqualifications */
+.insults { display: block; margin-top: 0.3rem; color: var(--garnet); text-decoration: none; font-size: 0.9rem; }
+.insults b { font-size: 1.2rem; }
+.cand.small .big { font-size: 3rem; font-weight: 800; color: var(--garnet); line-height: 1; }
+h3 { margin-top: 2.5rem; font-size: 1.3rem; }
+.graph img { margin: 0 auto; }
+.claim { margin-left: 0; }
+.graph { max-width: 100%; }

@@ -1,0 +1,15 @@
+---
+title: "Descalificaciones"
+---
+
+```{r}
+source("R/helpers.R", encoding = "UTF-8")
+q <- read_insults()
+```
+
+Además de cifras, en el debate hubo ataques personales. Aquí recogemos las descalificaciones: insultos, apodos y acusaciones dirigidas a la persona y no a sus políticas. Cada una lleva el minuto del vídeo para escucharla en su contexto. Las críticas a la gestión o a las propuestas de un rival no se cuentan.
+
+```{r}
+#| output: asis
+cat(insults_html(q))
+```

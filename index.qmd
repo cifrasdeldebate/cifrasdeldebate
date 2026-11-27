@@ -5,6 +5,7 @@ title: ""
 ```{r}
 source("R/helpers.R", encoding = "UTF-8")
 d <- read_claims()
+q <- read_insults()
 ```
 
 ::: {.hero}
@@ -23,7 +24,7 @@ d <- read_claims()
 ```{r}
 #| output: asis
 cards <- ""
-for (k in seq_len(nrow(candidates))) cards <- paste0(cards, card_html(d, k))
+for (k in seq_len(nrow(candidates))) cards <- paste0(cards, card_html(d, k, q))
 cat('<div class="cards">', cards, '</div>')
 ```
 

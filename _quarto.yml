@@ -14,6 +14,8 @@ website:
         text: Resumen
       - href: datos.qmd
         text: Los datos
+      - href: descalificaciones.qmd
+        text: Descalificaciones
       - href: metodologia.qmd
         text: Metodología
   page-footer:
@@ -23,10 +25,10 @@ lang: es
 
 format:
   html:
-    theme: none
+    theme: default
     css: styles.css
     toc: false
-    page-layout: full
+    page-layout: custom
     smooth-scroll: true
 
 execute:
