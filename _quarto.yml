@@ -6,9 +6,14 @@ project:
     - graficos_en/**
     - logos/**
     - documentos/**
+    - img/**
 
 website:
   title: "Cifras del debate"
+  site-url: "https://cifrasdeldebate.github.io/cifrasdeldebate/"
+  image: img/preview.png
+  open-graph: true
+  twitter-card: true
   description: "Las cifras del debate a cuatro del 26 de noviembre de 2026, contrastadas con estadísticas oficiales."
   navbar:
     left:
